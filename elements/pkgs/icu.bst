@@ -21,7 +21,7 @@ config:
       ./icu4c/source/configure
   build-commands:
     - |
-      make %{make-args}
+      make prefix=%{prefix} %{make-args}
   install-commands:
     - |
       make DESTDIR=%{install-root} install
