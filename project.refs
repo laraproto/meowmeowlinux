@@ -391,7 +391,7 @@ projects:
     pkgs/scdoc.bst:
     - ref: 24be30ef17d5ca0162f11b35258c8fa2413d556a
     pkgs/kde/extra-cmake-modules.bst:
-    - ref: 68483132b87f4d7b953aec94ef51d1234d41f937
+    - ref: 2958379fb49c71129f119ec17f88df0b5ea21550
     pkgs/libpng.bst:
     - ref: d80dd2a38a37f803cb9b6ac7b14bd6e74ddc3b654780a8380bdf93523fdb4389
     pkgs/brotli.bst:
@@ -3354,3 +3354,7 @@ projects:
     - ref: 975cc6526e892c6fad8fa49d0fef58565fbaa003
     pkgs/xfontutil.bst:
     - ref: 5c92c11482e017fa7210a71b6f44e40042816209
+    pkgs/kde/breeze-icons.bst:
+    - ref: 60ca51729f00b85813f01580fc9e85723245054d
+    pkgs/icu-new.bst:
+    - ref: 21d1eb0f306e1141c10931e914dfc038c06121da
