@@ -3,9 +3,7 @@ kind: autotools
 sources:
   - kind: git_repo
     url: github:telmich/gpm
-    track: 1.[0-80]*
-    exclude:
-      - "*pre*"
+    track: master
 
 build-depends:
   - groups/autotools.bst

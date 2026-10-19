@@ -3330,7 +3330,7 @@ projects:
     pkgs/slang.bst:
     - ref: f9145054ae131973c61208ea82486d5dd10e3c5cdad23b7c4a0617743c8f5a18
     pkgs/gpm.bst:
-    - ref: 9f52d8376b19faeb80382b98b90438efd566c616
+    - ref: e82d1a653ca94aa4ed12441424da6ce780b1e530
     pkgs/popt.bst:
     - ref: 916e61045d268f7e37ade5ec047eb77e8299e6ad
     pkgs/newt.bst:

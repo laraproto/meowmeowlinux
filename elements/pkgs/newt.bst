@@ -6,12 +6,15 @@ sources:
     # This is the latest tag, and will *NEVER* change as pagure is R/O.
     track: r0-52-25
 
+build-depends:
+  - groups/autotools.bst
+  - pkgs/gettext.bst
+
 depends:
   - pkgs/popt.bst
   - pkgs/slang.bst
 
-runtime-depends:
-  - pkgs/gpm.bst
+# TODO: --with-gpm-support for mouse support
 
 variables:
-  conf-local: --with-gpm-support
+  build-dir: "."

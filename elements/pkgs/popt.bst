@@ -8,3 +8,8 @@ sources:
 build-depends:
   - groups/autotools.bst
   - pkgs/automake.bst
+  - pkgs/gettext.bst
+  - pkgs/tar.bst
+  - pkgs/gzip.bst
+  - pkgs/findutils.bst
+  - pkgs/libtool.bst
