@@ -22,7 +22,7 @@ purism: https://source.puri.sm/
 libburnia: https://dev.lovelyhq.com/libburnia/
 google: https://dl.google.com/
 efifs: https://github.com/pbatard/efifs/releases/download/v1.8/
-netfilter: https://git.netfilter.org/ # dumb http protocol
+netfilter: https://git.netfilter.org/
 ghostscript: https://git.ghostscript.com/ # dumb http protocol
 nvidia: https://download.nvidia.com/
 w1fi: https://w1.fi/
@@ -60,3 +60,4 @@ alsa: https://alsa-project.org/files/pub/
 duktape: https://duktape.org/
 jedsoft: https://www.jedsoft.org/releases/
 ffmpeg: https://ffmpeg.org/releases/
+thrysoee: https://www.thrysoee.dk/

@@ -1,0 +1,20 @@
+Submitted by:            Taxrosdev
+Date:                    2026-10-20
+Description:             Fixes ncurses search paths
+--- a/configure.ac
++++ b/configure.ac
+@@ -45,11 +45,11 @@
+ AC_PROG_AWK
+ EL_MANTYPE
+ 
+-AC_CHECK_LIB(ncurses, tgetent,,
++AC_CHECK_LIB(ncursesw, tgetent,,
+   [AC_CHECK_LIB(curses, tgetent,,
+     [AC_CHECK_LIB(termcap, tgetent,,
+       [AC_CHECK_LIB(tinfo, tgetent,,
+-        [AC_MSG_ERROR([libncurses, libcurses, libtermcap or libtinfo is required!])]
++        [AC_MSG_ERROR([libncursesw, libcurses, libtermcap or libtinfo is required!])]
+       )]
+     )]
+   )]
+
