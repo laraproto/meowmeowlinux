@@ -11,7 +11,7 @@ build-depends:
   - pkgs/pkgconf.bst
   - pkgs/flex.bst
   - pkgs/bison.bst
-  - pkgs/glib.bst
+  - pkgs/glib-stage1.bst
 
 depends:
   - pkgs/libxslt.bst

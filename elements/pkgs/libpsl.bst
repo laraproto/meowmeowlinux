@@ -10,7 +10,7 @@ build-depends:
   - pkgs/automake.bst
   - pkgs/m4.bst
   - pkgs/gettext.bst
-  - pkgs/glib.bst
+  - pkgs/glib-stage1.bst
   # TODO - pkgs/gtk-doc.bst
   - pkgs/python/pygments.bst
   - pkgs/pkgconf.bst

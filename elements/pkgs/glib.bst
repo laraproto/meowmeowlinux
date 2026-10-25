@@ -30,10 +30,14 @@ build-depends:
 depends:
   - pkgs/zlib.bst
   - pkgs/pcre2.bst
+  - pkgs/gobject-introspection.bst
 
 variables:
-  meson-local: -Dselinux=disabled # TODO
+  meson-local: >-
+    -D introspection=enabled
+    -D selinux=disabled # TODO
 
 environment:
   ZLIB_LIBS: ""
   ZLIB_CFLAGS: ""
+  PKG_CONFIG_PATH: "/usr/lib/pkgconfig:/usr/share/pkgconfig"

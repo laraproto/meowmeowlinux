@@ -25,7 +25,7 @@ efifs: https://github.com/pbatard/efifs/releases/download/v1.8/
 netfilter: https://git.netfilter.org/
 ghostscript: https://git.ghostscript.com/ # dumb http protocol
 nvidia: https://download.nvidia.com/
-w1fi: https://w1.fi/
+w1fi: https://w1.fi/releases/
 pypi: https://files.pythonhosted.org/packages/
 cpan: https://cpan.metacpan.org/
 cargo: https://static.crates.io/crates/
@@ -61,3 +61,4 @@ duktape: https://duktape.org/
 jedsoft: https://www.jedsoft.org/releases/
 ffmpeg: https://ffmpeg.org/releases/
 thrysoee: https://www.thrysoee.dk/
+mozilla: https://archive.mozilla.org/pub/

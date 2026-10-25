@@ -3366,3 +3366,55 @@ projects:
     - ref: 8c2f60661c9e8e85869f82db25961b45a8d07554
     pkgs/libedit.bst:
     - ref: 432d5e7ea8b0116dd39f2eca7bc11d0eed77faa6b77ea526ace89907c23ea4a0
+    pkgs/libnvme.bst:
+    - ref: 07d6c32c10fd63fad141cd0120314a055695de32
+    pkgs/nss.bst:
+    - ref: ca0005bc77e9255d9942103e6f9756cfe311a3df72afa99860709e386eb3c167
+    pkgs/nspr.bst:
+    - ref: c0c1884c627f3db7a783f7c7314c695226b2043696791d15519e7e0578c19bdc
+    pkgs/p11-kit.bst:
+    - ref: 120050e353e8f43d7c40bbcc047f667f903f4de5
+    - ref: 6d56219d6cd640f3629fb621b01068d7e768efc6
+    pkgs/libtasn.bst:
+    - suffix: libtasn1/libtasn1-4.21.0.tar.gz
+      sha256sum: 1d8a444a223cc5464240777346e125de51d8e6abf0b8bac742ac84609167dc87
+    pkgs/libusb.bst:
+    - ref: bc368fb1335c01963cc108934d37db54a34e060d
+    pkgs/wpa-supplicant.bst:
+    - ref: 08e23937e16d0155e55cab2b51f51fbe10d80a1aa91c4e15442645059b737ef6
+    pkgs/libnl.bst:
+    - ref: 43878680c994989f16637dc47be19bb8dc154985
+    pkgs/upower.bst:
+    - ref: 233615a1505166ef4a28c959836fe8c7781f5697
+    pkgs/check.bst:
+    - ref: 11970a7e112dfe243a2e68773f014687df2900e8
+    pkgs/networkmanager.bst:
+    - ref: 7406dfbcc35beed79bf2734e3e7376ead320bd99
+    pkgs/libbpf.bst:
+    - ref: 3b4f0ef5a6fa247ce1958d909c0e85e760249840
+    pkgs/chrony.bst:
+    - ref: 8df4f1263e206585e6c4e61352d042c2dd12916a
+    pkgs/modemmanager.bst:
+    - ref: 61e2f69d489eceb51c0ac21c2989c18c3f00f734
+    pkgs/libmbim.bst:
+    - ref: 2bca5d22137883f348cb117597746483637491db
+    pkgs/libqmi.bst:
+    - ref: e3d79ed3f7fdc6a7fa8b374860b1c23a8f172812
+    pkgs/vala.bst:
+    - ref: e74724d2646b0cda103984f1d6c4045db2262726
+    pkgs/vala-bootstrap.bst:
+    - ref: b2beeaccdf2307ced172646c2ada9765e1747b28
+    pkgs/gobject-introspection-stage1.bst:
+    - ref: 920d1a3fcedeadc32acff95c2e203b319039dd4b4a08dd1a2dfd283d19c0b9ae
+    pkgs/glib-introspection.bst:
+    - ref: e05063ccc6c8f222465a1080927f4c14349f3de6
+    - ref: 2b42fc75f09dbe1cd1057580b5782b08f2dcb400
+    pkgs/pycairo.bst:
+    - ref: 5617d48b204e817779c259d958470527f034cb96
+    pkgs/pygobject.bst:
+    - ref: 85618f126d8aaa26dc88515b8f19ad8a8d570381
+    - ref: b8fe76f597af6593dfcb43a6dd388bab98938b91
+    - ref: 2d70188d700d7b0b60ba91210d633b1f745f0c9f
+    pkgs/glib-stage1.bst:
+    - ref: e05063ccc6c8f222465a1080927f4c14349f3de6
+    - ref: 2b42fc75f09dbe1cd1057580b5782b08f2dcb400
