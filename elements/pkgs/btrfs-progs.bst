@@ -14,7 +14,7 @@ build-depends:
   - pkgs/python/sphinx.bst
 
 depends:
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/zstd.bst
   - pkgs/zlib.bst
   - pkgs/lzo.bst

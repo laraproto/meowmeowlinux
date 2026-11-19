@@ -12,6 +12,6 @@ build-depends:
 
 depends:
   - pkgs/libcbor.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/zlib.bst
   - pkgs/systemd.bst

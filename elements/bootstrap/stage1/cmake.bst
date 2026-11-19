@@ -10,7 +10,7 @@ build-depends:
 depends:
   - bootstrap/stage1/glibc.bst
   - bootstrap/stage1/libidn2.bst
-  - bootstrap/stage1/openssl3.bst
+  - bootstrap/stage1/openssl.bst
 
 sources:
   - kind: git_tag

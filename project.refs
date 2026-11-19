@@ -172,7 +172,7 @@ projects:
     - suffix: make/make-4.4.1.tar.gz
       sha256sum: dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3
     pkgs/cmake.bst:
-    - ref: v4.4.4-0-g2e0b3aec14fe2e3e555faac4698e281749aae4b5
+    - ref: v4.5.0-30-g20d857ae869d8c296ec3646df7790e554e5aa255
     bootstrap/stage1/cmake.bst:
     - ref: v4.4.4-0-g2e0b3aec14fe2e3e555faac4698e281749aae4b5
     bootstrap/stage1/llvm.bst:
@@ -192,20 +192,12 @@ projects:
       sha256sum: bfd19cb06cc71f3352d567e90284d8cdac02ac89774bbeadf0b533b0c11432fd
     pkgs/libidn2.bst:
     - ref: f557911bf6171621e1f72ff35f5b1825bb35b52ed45325dcdee931e5d3c0787a
-    pkgs/openssl.bst:
-    - ref: af1775b60dfa141a4ad762585052cabeb9f37e9e
     pkgs/autoconf.bst:
     - suffix: autoconf/autoconf-2.73.tar.xz
       sha256sum: 9fd672b1c8425fac2fa67fa0477b990987268b90ff36d5f016dae57be0d6b52e
     pkgs/m4.bst:
     - suffix: m4/m4-1.4.21.tar.xz
       sha256sum: f25c6ab51548a73a75558742fb031e0625d6485fe5f9155949d6486a2408ab66
-    bootstrap/stage1/openssl.bst:
-    - ref: af1775b60dfa141a4ad762585052cabeb9f37e9e
-    bootstrap/stage1/openssl3.bst:
-    - ref: c8bd5a57108599ac650bbae77fcabe3109dab2e8
-    pkgs/openssl3.bst:
-    - ref: c8bd5a57108599ac650bbae77fcabe3109dab2e8
     pkgs/ninja.bst:
     - ref: v1.13.2-0-g3441b633c2fe2c494e958780ba0f4227b1327634
     pkgs/meson.bst:
@@ -3422,3 +3414,7 @@ projects:
     - ref: e74724d2646b0cda103984f1d6c4045db2262726
     pkgs/bash-completion.bst:
     - ref: b80d38cce5645fb98acd4eba857843fdf66be570
+    pkgs/openssl.bst:
+    - ref: c8bd5a57108599ac650bbae77fcabe3109dab2e8
+    bootstrap/stage1/openssl.bst:
+    - ref: c8bd5a57108599ac650bbae77fcabe3109dab2e8

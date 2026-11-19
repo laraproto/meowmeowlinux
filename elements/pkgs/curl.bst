@@ -10,7 +10,7 @@ build-depends:
   - pkgs/automake.bst
   - pkgs/m4.bst
   - pkgs/libtool.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/pkgconf.bst
 
 depends:

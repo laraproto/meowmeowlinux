@@ -12,7 +12,7 @@ build-depends:
   - pkgs/m4.bst
   - pkgs/findutils.bst
   - pkgs/pkgconf.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/zstd.bst
   - pkgs/zlib.bst
   - pkgs/xz.bst

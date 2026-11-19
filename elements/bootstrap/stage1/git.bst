@@ -8,7 +8,7 @@ sources:
     url: github:git/git
     track: v*.*.*
     exclude:
-    - "*-*"
+      - "*-*"
 
 build-depends:
   - bootstrap/stage1/rust.bst
@@ -24,7 +24,7 @@ build-depends:
   - bootstrap/stage1/gettext.bst
 
 depends:
-  - bootstrap/stage1/openssl3.bst
+  - bootstrap/stage1/openssl.bst
   - bootstrap/stage1/zlib.bst
   - bootstrap/stage1/curl.bst
   - bootstrap/stage1/perl.bst
@@ -36,7 +36,7 @@ config:
       autoreconf
       ./configure --prefix=%{prefix} --without-tcltk
   build-commands:
-    - | 
+    - |
       make all
   install-commands:
     - |

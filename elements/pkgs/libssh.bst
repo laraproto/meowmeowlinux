@@ -10,4 +10,4 @@ build-depends:
   - pkgs/cmake.bst
 
 depends:
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst

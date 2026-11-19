@@ -18,7 +18,7 @@ build-depends:
 depends:
   - pkgs/perl.bst
   - pkgs/curl.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/zlib.bst
   - pkgs/expat.bst
   - pkgs/diffutils.bst

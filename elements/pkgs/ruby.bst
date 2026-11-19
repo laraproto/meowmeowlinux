@@ -14,7 +14,7 @@ depends:
   - pkgs/libyaml.bst
   - pkgs/zlib.bst
   - pkgs/libffi.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
 
 variables:
   conf-local: >-

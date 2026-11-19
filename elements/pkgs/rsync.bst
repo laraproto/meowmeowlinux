@@ -18,7 +18,7 @@ depends:
   - pkgs/zstd.bst
   - pkgs/lz4.bst
   - pkgs/acl.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/libidn2.bst
   - pkgs/python.bst
   - pkgs/xxhash.bst

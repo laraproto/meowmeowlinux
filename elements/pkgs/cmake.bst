@@ -14,5 +14,5 @@ build-depends:
 
 depends:
   - pkgs/libidn2.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/ninja.bst

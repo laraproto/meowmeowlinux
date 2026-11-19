@@ -8,7 +8,7 @@ sources:
     url: github:curl/curl
     track: curl-*_*_*
     exclude:
-    - curl-*-*
+      - curl-*-*
 
 build-depends:
   - bootstrap/stage1/independent.bst
@@ -18,7 +18,7 @@ build-depends:
   - bootstrap/stage1/libtool.bst
 
 depends:
-  - bootstrap/stage1/openssl3.bst
+  - bootstrap/stage1/openssl.bst
 
 variables:
   conf-local: --with-openssl --without-libpsl

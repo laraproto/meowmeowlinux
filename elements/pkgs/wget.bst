@@ -11,7 +11,7 @@ build-depends:
 depends:
   - pkgs/zlib.bst
   - pkgs/libpsl.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
 
 variables:
   conf-local: >-

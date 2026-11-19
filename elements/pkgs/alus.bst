@@ -32,7 +32,7 @@ build-depends:
   - pkgs/gcc.bst
 
 depends:
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
 
 config:
   build-commands:

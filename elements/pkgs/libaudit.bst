@@ -16,7 +16,7 @@ build-depends:
   - pkgs/m4.bst
   - pkgs/diffutils.bst
   - pkgs/pkgconf.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/libtool.bst
   - pkgs/findutils.bst
   - pkgs/swig.bst

@@ -10,7 +10,7 @@ build-depends:
 
 depends:
   - pkgs/libnl.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/dbus.bst
   - pkgs/pkgconf.bst
   - pkgs/systemd.bst

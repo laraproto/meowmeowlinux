@@ -5,7 +5,7 @@ sources:
     url: github:openssl/openssl
     track: openssl-3.*.*
     exclude:
-    - openssl-*-*
+      - openssl-*-*
 
 build-depends:
   - groups/autotools.bst

@@ -13,7 +13,7 @@ build-depends:
 depends:
   - groups/xorg.bst
   - pkgs/wayland.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/dbus-broker.bst
   - pkgs/mesa.bst
   - pkgs/wayland.bst

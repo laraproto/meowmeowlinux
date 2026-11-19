@@ -20,7 +20,7 @@ build-depends:
   - pkgs/gettext.bst
   - pkgs/cmake.bst
   - pkgs/git.bst
-  - pkgs/pkgconf.bst  
+  - pkgs/pkgconf.bst
   - pkgs/acl.bst
   - pkgs/elfutils.bst
   - pkgs/lz4.bst
@@ -33,7 +33,7 @@ build-depends:
 
 depends:
   - pkgs/zstd.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/bzip2.bst
   - pkgs/zstd.bst
   - pkgs/linux-pam.bst

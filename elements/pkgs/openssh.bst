@@ -9,7 +9,7 @@ build-depends:
 
 depends:
   - pkgs/linux-pam.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
 
 variables:
   conf-local: >-

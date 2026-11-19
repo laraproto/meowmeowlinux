@@ -14,7 +14,7 @@ depends:
   - pkgs/opus.bst
   - pkgs/libva.bst
   - pkgs/libdrm.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/nasm.bst
 
 config:

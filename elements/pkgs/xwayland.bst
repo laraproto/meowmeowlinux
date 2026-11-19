@@ -20,6 +20,6 @@ depends:
   - pkgs/xtrans.bst
   - pkgs/libxkbfile.bst
   - pkgs/libxfont.bst
-  - pkgs/openssl3.bst
+  - pkgs/openssl.bst
   - pkgs/systemd.bst
   - pkgs/libaudit.bst
