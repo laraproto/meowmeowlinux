@@ -3418,3 +3418,7 @@ projects:
     pkgs/glib-stage1.bst:
     - ref: e05063ccc6c8f222465a1080927f4c14349f3de6
     - ref: 2b42fc75f09dbe1cd1057580b5782b08f2dcb400
+    bootstrap/stage1/vala.bst:
+    - ref: e74724d2646b0cda103984f1d6c4045db2262726
+    pkgs/bash-completion.bst:
+    - ref: b80d38cce5645fb98acd4eba857843fdf66be570
