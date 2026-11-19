@@ -12,7 +12,7 @@ depends:
   - pkgs/shadow.bst
   - pkgs/mesa.bst
   - pkgs/tzdata.bst
-  #- pkgs/networkmanager.bst
+  - pkgs/networkmanager.bst
 
   # Filesystems
   - pkgs/btrfs-progs.bst

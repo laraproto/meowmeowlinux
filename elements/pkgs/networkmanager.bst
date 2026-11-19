@@ -8,6 +8,7 @@ sources:
       - "*-*"
   - kind: local
     path: files/NetworkManager
+    directory: NetworkManager
 
 build-depends:
   - groups/autotools.bst
@@ -17,6 +18,7 @@ build-depends:
   - pkgs/cmake.bst
   - pkgs/gettext.bst
   - pkgs/glib.bst
+  - pkgs/findutils.bst
 
 depends:
   - pkgs/libaudit.bst
@@ -49,6 +51,7 @@ variables:
     -D nm_cloud_setup=false
     -D clat=false
     -D tests=no
+    -D man=false
 
 config:
   install-commands:
@@ -57,7 +60,8 @@ config:
         mkdir -pv %{install-root}/etc
         cp -r NetworkManager %{install-root}/etc
       - |
-        cat <EOF >> %{install-root}/usr/share/polkit-1/rules.d/org.freedesktop.NetworkManager.rules
+        mkdir -pv %{install-root}/usr/share/polkit-1/rules.d
+        cat <<EOF >> %{install-root}/usr/share/polkit-1/rules.d/org.freedesktop.NetworkManager.rules
         polkit.addRule(function(action, subject) {
             if (action.id == "org.freedesktop.NetworkManager.settings.modify.system" &&
                 subject.isInGroup("wheel") &&
