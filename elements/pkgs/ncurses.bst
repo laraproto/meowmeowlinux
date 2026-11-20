@@ -6,6 +6,7 @@ kind: autotools
 build-depends:
   - bootstrap/stage1/independent.bst
   - bootstrap/linker.bst
+  - bootstrap/stage1/pkg-config.bst
 
 sources:
   - kind: git_repo
@@ -26,3 +27,5 @@ variables:
     --without-ada
     --without-normal
     --without-debug
+    --enable-pc-files
+    --with-pkg-config-libdir=/usr/lib/pkgconfig

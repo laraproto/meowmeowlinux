@@ -6,6 +6,10 @@ sources:
     track: v*
     exclude:
       - v*-*
+  - kind: git
+    url: gitlab:qemu-project/keycodemapdb
+    track: master
+    directory: subprojects/keycodemapdb
 
 build-depends:
   - groups/autotools.bst
@@ -17,9 +21,22 @@ build-depends:
   - pkgs/glib.bst
   - pkgs/pkgconf.bst
   - pkgs/gnutls.bst
+  - pkgs/gettext.bst
+  - pkgs/json-c.bst
+  - pkgs/libcap-ng.bst
+  - pkgs/polkit.bst
+  - pkgs/cmake.bst
+  - pkgs/libaudit.bst
+  - pkgs/bash-completion.bst
+  - pkgs/acl.bst
+  - pkgs/attr.bst
+  - pkgs/libtirpc.bst
+  - pkgs/openssh.bst
 
 depends:
   - pkgs/qemu.bst
+  - pkgs/libpciaccess.bst
+  - pkgs/ncurses.bst
 
 variables:
   meson-local: >-
@@ -27,3 +44,5 @@ variables:
     -D docs=disabled
     -D system=true
     -D driver_qemu=enabled
+    -D driver_libvirtd=enabled
+    -D driver_remote=enabled

@@ -3422,6 +3422,7 @@ projects:
     - ref: b80d38cce5645fb98acd4eba857843fdf66be570
     pkgs/libvirt.bst:
     - ref: 7e809448198e629c48fd6862f2c1c1b909469472
+    - ref: 54788039c0b3486a8883090d6736c2500177af29
     pkgs/gnutls.bst:
     - ref: 6542d6fc9e05a7fd5370da0832dbbc6bbd7a54db
     - ref: 41bae5c2f367ca71652f3b1f98f1257035994acd
@@ -3448,3 +3449,14 @@ projects:
     - ref:
         sha256sum: e07bbc54a0d798fe6010a12398422e62a8bfbba95c394fd0956ef58cb4d3e260
         suffix: 43/f8/0a71edf031f03c40db17503cb8ca78a69a171254e568e7db241b0ab57ea1/snowballstemmer-3.1.1.tar.gz
+    pkgs/crun.bst:
+    - ref: a84965e1278d08d6c75d5b8a41a3e72a7a11fa5b
+    - ref: 65e2c08f43f3afda5edcb81652471adfefa296dc
+    - ref: 4feed4a6674e59d301b9294f187ac46acb2de99f
+    - ref: 20f948a4a944629335518533250dd719fedd73f2
+    pkgs/json-c.bst:
+    - ref: aa716cd8d663c976b99b0f30f102ee1d8ef63146
+    pkgs/libcap.bst:
+    - ref: a1fef85d27d0ee12729a64d1c9b2183c6007e56a
+    pkgs/conmon.bst:
+    - ref: c8cc2c4db27531bd4e084ce7857f73cd21ee639d
