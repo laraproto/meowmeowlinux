@@ -5,7 +5,7 @@ sources:
     url: github:sphinx-doc/sphinx
     track: "*.*.*"
     exclude:
-    - v*rc*
+      - v*rc*
 
 build-depends:
   - groups/python.bst
