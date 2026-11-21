@@ -7,7 +7,7 @@ build-server:
 nspawn-server: build-server
     rm -rf targets/server
     bst artifact checkout targets/server.bst
-    systemd-nspawn --boot --directory targets/server
+    systemd-nspawn --boot --directory targets/server --network-veth -x
 
 vm-server: build-server
     bst build targets/server-live.bst
