@@ -3354,8 +3354,6 @@ projects:
     - ref: 5c92c11482e017fa7210a71b6f44e40042816209
     pkgs/kde/breeze-icons.bst:
     - ref: 60ca51729f00b85813f01580fc9e85723245054d
-    pkgs/icu-new.bst:
-    - ref: 21d1eb0f306e1141c10931e914dfc038c06121da
     pkgs/libnml.bst:
     - ref: 493aacf2ec9cc61a5b30d77cd55ec248f033bc74
     pkgs/libnftnl.bst:
