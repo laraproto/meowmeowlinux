@@ -14,6 +14,7 @@ depends:
   - pkgs/mesa.bst
   - pkgs/tzdata.bst
   - pkgs/networkmanager.bst
+  - pkgs/fwupd.bst
 
   # Filesystems
   - pkgs/btrfs-progs.bst

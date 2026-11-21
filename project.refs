@@ -4520,3 +4520,11 @@ projects:
     - ref: e893043ee00c29ac1083b2151d4fb287d939a9fc
     pkgs/dmidecode.bst:
     - ref: 2c3aed12c85a1e6a9410d406d5e417c455466dc1bc7c89278bb32cf7cad91e8a
+    pkgs/fwupd.bst:
+    - ref: 985c4cdc618377cd8aac96a3866230ed5a8602a2
+    pkgs/libxmlb.bst:
+    - ref: 35e0ece96ae9438ccdfe9fca5f11c161e396a481
+    pkgs/sqlite.bst:
+    - ref: 57520227c95396ce39ba6ecaac8d475b78dd3964
+    pkgs/hwdata.bst:
+    - ref: 1cf7032160ad57e2eaad36c4f23eede1edd8203b
