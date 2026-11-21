@@ -22,12 +22,14 @@ build-depends:
   - pkgs/automake.bst
   - pkgs/libtool.bst
   - pkgs/python.bst
-  - pkgs/json-c.bst
   - pkgs/libcap-ng.bst
-  - pkgs/libcap.bst
-  - pkgs/libseccomp.bst
-  - pkgs/systemd.bst
   - pkgs/git.bst
   - pkgs/diffutils.bst
   - pkgs/findutils.bst
   - pkgs/gperf.bst
+
+depends:
+  - pkgs/json-c.bst
+  - pkgs/libcap.bst
+  - pkgs/libseccomp.bst
+  - pkgs/systemd.bst

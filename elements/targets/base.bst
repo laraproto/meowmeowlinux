@@ -28,3 +28,5 @@ depends:
   - pkgs/man-db.bst
   - pkgs/man-pages.bst
   - pkgs/less.bst
+  - pkgs/grep.bst
+  - pkgs/findutils.bst
