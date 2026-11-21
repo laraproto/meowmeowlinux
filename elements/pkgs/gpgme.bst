@@ -18,3 +18,9 @@ depends:
 
 variables:
   conf-local: --disable-doc
+
+config:
+  install-commands:
+    (>):
+      - |
+        rm %{install-root}/usr/share/info/dir
