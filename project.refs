@@ -3460,3 +3460,21 @@ projects:
     - ref: a1fef85d27d0ee12729a64d1c9b2183c6007e56a
     pkgs/conmon.bst:
     - ref: c8cc2c4db27531bd4e084ce7857f73cd21ee639d
+    pkgs/podman.bst:
+    - ref: 055de046937d29450f310fce0fe3071485d8bed9
+    pkgs/libassuan.bst:
+    - ref: 0f84595a4bc706d3afb969d59618244c7db3b59f
+    pkgs/gpgme.bst:
+    - ref: 5c2e9553adda72753d7edc4d755814689968f88e
+    pkgs/libgpg-error.bst:
+    - ref: 687c9da501c21a64f7dcedfa73146a4670009cea
+    pkgs/gpg.bst:
+    - ref: 21c7d29d6ed2eb891f7f66f83bcf764fcaaa6752
+    pkgs/npth.bst:
+    - ref: 64905e765aad9de6054ef70a97fc30bd992ce999
+    pkgs/libksba.bst:
+    - ref: 7434e5c28cb299388d93ac030cf77753d1ccdf78
+    pkgs/libgcrypt.bst:
+    - ref: d77f68f48879510e79a2f65977ccc68981781ea0923e5bdffac2a193ea3d660e
+    pkgs/fig2dev.bst:
+    - ref: 15e246c8d13cc72de25e08314038ad50ce7d2defa9cf1afc172fd7f5932090b1
