@@ -47,4 +47,4 @@ config:
   configure-commands:
     - |
       ./autogen.sh
-      ./configure
+      ./configure --prefix=%{prefix}

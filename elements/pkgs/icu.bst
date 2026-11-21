@@ -18,7 +18,7 @@ depends:
 config:
   configure-commands: 
     - |
-      ./icu4c/source/configure
+      ./icu4c/source/configure --prefix=%{prefix} --sbindir=%{bindir}
   build-commands:
     - |
       make %{make-args}

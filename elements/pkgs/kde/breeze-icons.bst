@@ -16,7 +16,7 @@ build-depends:
 
 depends:
   - pkgs/kde/qt.bst
-  - pkgs/icu-new.bst
+  - pkgs/icu.bst
 
 variables:
   cmake-local: -D BUILD_TESTING=OFF

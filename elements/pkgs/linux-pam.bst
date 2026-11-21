@@ -11,3 +11,10 @@ build-depends:
   - pkgs/bison.bst
   - pkgs/flex.bst
   - pkgs/pkgconf.bst
+  - pkgs/gettext.bst
+  - pkgs/libtirpc.bst
+
+variables:
+  meson-local: >-
+    -D pam_unix=enabled
+    -D lckpwdf=true
