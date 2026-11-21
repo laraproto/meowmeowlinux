@@ -11,6 +11,7 @@ fdo-ftp: https://www.freedesktop.org/software/
 sourceware: https://sourceware.org/git/
 kernel: https://git.kernel.org/pub/scm/
 gnupg: https://dev.gnupg.org/source/
+gnupg-dl: https://gnupg.org/ftp/
 videolan: https://code.videolan.org/videolan/
 xiph: https://gitlab.xiph.org/xiph/
 chromium: https://chromium.googlesource.com/
