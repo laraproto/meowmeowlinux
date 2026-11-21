@@ -19,3 +19,4 @@ depends:
   - pkgs/crun.bst
   - pkgs/gpgme.bst
   - pkgs/libseccomp.bst
+  - pkgs/netavark.bst
