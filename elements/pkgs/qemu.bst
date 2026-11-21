@@ -62,3 +62,7 @@ config:
       cp -v subprojects/packagefiles/berkeley-softfloat-3/* subprojects/berkeley-softfloat-3/
       cp -v subprojects/packagefiles/berkeley-testfloat-3/* subprojects/berkeley-testfloat-3/
       ./configure
+  install-commands:
+    (>):
+      - |
+        mv %{install-root}/usr/local/* %{install-root}/usr/.

@@ -59,3 +59,5 @@ config:
       Libs: -L%{libdir} -lssl3 -lsmime3 -lnss3 -lnssutil3
       Cflags: -I%{includedir}/nss
       EOF
+  # - |
+  #   install -vD ca-bundle.trust.p11-kit %{install-root}%{prefix}/share/ca-certificates/trust-source/mozilla.trust.p11-kit
