@@ -53,3 +53,9 @@ config:
         rm %{install-root}/usr/share/info/dir
       - |
         rm %{install-root}/usr/lib64
+
+#public:
+#  bst:
+#    split-rules:
+#      libs:
+#        - %{libdir}/libgcc_s*

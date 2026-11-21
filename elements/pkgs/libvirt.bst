@@ -20,7 +20,6 @@ build-depends:
   - pkgs/libxslt.bst
   - pkgs/glib.bst
   - pkgs/pkgconf.bst
-  - pkgs/gnutls.bst
   - pkgs/gettext.bst
   - pkgs/json-c.bst
   - pkgs/libcap-ng.bst
@@ -30,13 +29,16 @@ build-depends:
   - pkgs/bash-completion.bst
   - pkgs/acl.bst
   - pkgs/attr.bst
-  - pkgs/libtirpc.bst
   - pkgs/openssh.bst
 
 depends:
   - pkgs/qemu.bst
   - pkgs/libpciaccess.bst
   - pkgs/ncurses.bst
+  - pkgs/libtirpc.bst
+  - pkgs/gnutls.bst
+  - pkgs/gcc.bst # TODO: gcc-libs
+  - pkgs/dmidecode.bst
 
 variables:
   meson-local: >-
@@ -46,3 +48,9 @@ variables:
     -D driver_qemu=enabled
     -D driver_libvirtd=enabled
     -D driver_remote=enabled
+
+config:
+  install-commands:
+    (>):
+      - mv %{install-root}/usr/lib64/* %{install-root}/usr/lib/.
+      - rmdir %{install-root}/usr/lib64

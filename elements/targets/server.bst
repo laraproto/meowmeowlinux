@@ -9,3 +9,4 @@ depends:
 
   # Containers
   - pkgs/podman.bst
+  - pkgs/podman-config.bst

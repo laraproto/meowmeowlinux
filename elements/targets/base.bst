@@ -10,6 +10,7 @@ depends:
   - pkgs/uki.bst
   - pkgs/linux/kernel.bst
   - pkgs/shadow.bst
+  - pkgs/linux-pam-config.bst
   - pkgs/mesa.bst
   - pkgs/tzdata.bst
   - pkgs/networkmanager.bst
@@ -30,3 +31,5 @@ depends:
   - pkgs/less.bst
   - pkgs/grep.bst
   - pkgs/findutils.bst
+  - pkgs/diffutils.bst
+  - pkgs/iproute2.bst
