@@ -17,6 +17,7 @@ build-depends:
 
 depends:
   - pkgs/ncurses.bst
+  - pkgs/gcc-libs.bst
 
 sources:
   - kind: gnu

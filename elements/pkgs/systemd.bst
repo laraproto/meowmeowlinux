@@ -43,6 +43,9 @@ depends:
   - pkgs/libffi.bst
   - pkgs/util-linux.bst
 
+runtime-depends:
+  - pkgs/gcc-libs.bst
+
 variables:
   meson-local: >-
     -D sbat-distro=meowmeowlinux 

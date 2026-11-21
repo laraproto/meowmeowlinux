@@ -120,7 +120,7 @@ projects:
       sha256sum: 9aa0cc780dec156b8282844833b342ab7cb08c25d2cd9a1869cdd0df31deff48
     pkgs/zlib.bst:
     - ref: 12731092979c6d07f42da27da673a9f6c7b13586
-    pkgs/gcc.bst:
+    pkgs/gcc-base.bst:
     - suffix: gcc/gcc-16.2.0/gcc-16.2.0.tar.xz
       sha256sum: e6738e29597f733270731aa90600f37ffdc045079dfc27ec7e8192cc81085c3e
     - suffix: gmp/gmp-6.3.0.tar.xz

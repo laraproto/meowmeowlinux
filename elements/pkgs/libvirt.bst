@@ -37,7 +37,7 @@ depends:
   - pkgs/ncurses.bst
   - pkgs/libtirpc.bst
   - pkgs/gnutls.bst
-  - pkgs/gcc.bst # TODO: gcc-libs
+  - pkgs/gcc-libs.bst
   - pkgs/dmidecode.bst
 
 variables:

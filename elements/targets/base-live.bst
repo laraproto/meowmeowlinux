@@ -11,7 +11,6 @@ build-depends:
       location: /sysroot
   - groups/minimum.bst
   - pkgs/systemd.bst
-  - pkgs/gcc.bst
   - pkgs/temp.bst
   - pkgs/alus.bst
   - pkgs/dosfstools.bst
