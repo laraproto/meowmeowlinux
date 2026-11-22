@@ -33,10 +33,11 @@ config:
   install-commands:
     - |
       mkdir -pv %{install-root}/usr/lib
-      ln -sfv ./pkcs11/p11-kit-trust.so %{install-root}/usr/lib/libnssckbi.so
     - |
       install -v -m755 ./dist/Linux*/lib/*.so  %{install-root}/usr/lib
       install -v -m755 ./dist/Linux*/lib/*.chk  %{install-root}/usr/lib
+    - |
+      ln -sfv ./pkcs11/p11-kit-trust.so %{install-root}/usr/lib/libnssckbi.so
     - |
       mkdir -pv %{install-root}/usr/include/nss
       cp -rL ./dist/public/nss/* %{install-root}/usr/include/nss
@@ -59,5 +60,3 @@ config:
       Libs: -L%{libdir} -lssl3 -lsmime3 -lnss3 -lnssutil3
       Cflags: -I%{includedir}/nss
       EOF
-  # - |
-  #   install -vD ca-bundle.trust.p11-kit %{install-root}%{prefix}/share/ca-certificates/trust-source/mozilla.trust.p11-kit

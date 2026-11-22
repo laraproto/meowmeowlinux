@@ -17,3 +17,6 @@ depends:
   - pkgs/libtasn.bst
   - pkgs/systemd.bst
   - pkgs/libffi.bst
+
+variables:
+  meson-local: -D trust_paths=/etc/ca-certificates/trust-source:/usr/share/ca-certificates/trust-source

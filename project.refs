@@ -6176,3 +6176,9 @@ projects:
     - ref: 15393e4937aa95bcf865d92143735746aeb654fa
     pkgs/cairo-stage1.bst:
     - ref: 018b3424a10ecd37450360f21454ecf0f3007e17
+    pkgs/ca-certificates.bst:
+    - ref: bb3b300b457f44da9a9486917c3b33bbc5935ae3cdf60aa759a6880889439c50
+    - ref: 3bfadf722da6773bdabdd25bdf78158648043d1b7e57615574f189a88ca865dd
+    - ref: d2a1579dae05fd16175fac27ef08b54731ecefdf414085c610179afcf62b096c
+    pkgs/jansson.bst:
+    - ref: dbb5fb3636e155fccfce4cd215de752779bd6971

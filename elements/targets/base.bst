@@ -15,6 +15,7 @@ depends:
   - pkgs/tzdata.bst
   - pkgs/networkmanager.bst
   - pkgs/fwupd.bst
+  - pkgs/ca-certificates.bst
 
   # Filesystems
   - pkgs/btrfs-progs.bst
