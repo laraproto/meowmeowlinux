@@ -35,3 +35,4 @@ depends:
   - pkgs/findutils.bst
   - pkgs/diffutils.bst
   - pkgs/iproute2.bst
+  - pkgs/iputils.bst

@@ -6182,3 +6182,5 @@ projects:
     - ref: d2a1579dae05fd16175fac27ef08b54731ecefdf414085c610179afcf62b096c
     pkgs/jansson.bst:
     - ref: dbb5fb3636e155fccfce4cd215de752779bd6971
+    pkgs/iputils.bst:
+    - ref: 6e1cb146547eb6fbb127ffc8397a9241be0d33c2
