@@ -12,10 +12,16 @@ build-depends:
   - pkgs/flex.bst
   - pkgs/libtool.bst
   - pkgs/pkgconf.bst
+  - pkgs/diffutils.bst
 
 depends:
   - pkgs/libnftnl.bst
-  - pkgs/libedit.bst
+  - pkgs/readline.bst
+  - pkgs/jansson.bst
 
 variables:
-  conf-local: --disable-man-doc
+  conf-local: >-
+    --disable-man-doc
+    --with-cli=readline
+    --with-json
+    --disable-debug
