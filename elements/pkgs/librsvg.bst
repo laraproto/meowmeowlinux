@@ -14,3 +14,7 @@ build-depends:
   - pkgs/rust.bst
   - pkgs/meson.bst
   - pkgs/cargo-c.bst
+  - pkgs/cairo.bst
+  - pkgs/pkgconf.bst
+  - pkgs/harfbuzz.bst
+  - pkgs/pango.bst

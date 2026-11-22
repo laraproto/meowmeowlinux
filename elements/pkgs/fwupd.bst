@@ -22,7 +22,7 @@ build-depends:
   - pkgs/python/jinja2.bst
   - pkgs/python.bst
   - pkgs/gettext.bst
-  - pkgs/pycairo.bst
+  - pkgs/gzip.bst
 
 variables:
-  meson-local: -D docs=disabled
+  meson-local: -D docs=disabled -D plugin_uefi_capsule_splash=false

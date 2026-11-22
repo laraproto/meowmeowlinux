@@ -16,6 +16,10 @@ depends:
   - pkgs/pixman.bst
   - pkgs/glib.bst
   - pkgs/fontconfig.bst
+  - pkgs/libxcb.bst
+  - pkgs/libx11.bst
+  - pkgs/libxext.bst
+  - pkgs/lzo.bst
 
 variables:
   meson-local: >-
