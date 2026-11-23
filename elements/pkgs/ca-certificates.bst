@@ -60,10 +60,3 @@ config:
     - |
       install -vD ca-bundle.trust.p11-kit %{install-root}%{prefix}/share/ca-certificates/trust-source/mozilla.trust.p11-kit
       install -vD tls-ca-bundle.pem %{install-root}%{prefix}/share/ca-certificates/extracted/tls-ca-bundle.pem
-    - |
-      mkdir -pv %{install-root}%{sysconfdir}/ca-certificates/extracted
-      ln -sv ../../../%{datadir}/ca-certificates/extracted/tls-ca-bundle.pem %{install-root}%{sysconfdir}/ca-certificates/extracted/tls-ca-bundle.pem
-
-      mkdir -pv %{install-root}%{sysconfdir}/ssl/certs
-      ln -sfn ../ca-certificates/extracted/tls-ca-bundle.pem %{install-root}%{sysconfdir}/ssl/cert.pem
-      ln -sfn ../../ca-certificates/extracted/tls-ca-bundle.pem %{install-root}%{sysconfdir}/ssl/certs/ca-certificates.crt

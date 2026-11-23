@@ -4,6 +4,7 @@ depends:
   # Bare Base
   - groups/minimum.bst
   - pkgs/systemd.bst
+  - pkgs/tmpfiles.bst
   - pkgs/dbus.bst
   - pkgs/dbus-broker.bst
   - pkgs/alus.bst
