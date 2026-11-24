@@ -13,3 +13,6 @@ build-depends:
   - pkgs/protobuf.bst
   - pkgs/findutils.bst
   - pkgs/go-md2man.bst
+
+depends:
+  - pkgs/aardvark-dns.bst

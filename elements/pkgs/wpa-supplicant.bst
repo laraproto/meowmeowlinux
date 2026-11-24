@@ -26,10 +26,13 @@ config:
   install-commands:
     - |
       mkdir -pv %{install-root}/usr/bin
-      cp wpa_supplicant/wpa_{supplicant,passphrase,cli} %{install-root}/usr/bin/
+      install -vDm755 wpa_supplicant/wpa_{supplicant,passphrase,cli} %{install-root}/usr/bin/
     - |
       mkdir -pv %{install-root}/usr/lib/systemd/system
-      cp -v wpa_supplicant/systemd/*.service %{install-root}/usr/lib/systemd/system
+      install -vDm644 wpa_supplicant/systemd/*.service %{install-root}/usr/lib/systemd/system/
     - |
-      mkdir -pv %{install-root}/usr/share/dbus-1/system-services/
-      cp wpa_supplicant/dbus/fi.w1.wpa_supplicant1.service %{install-root}/usr/share/dbus-1/system-services/
+      mkdir -pv %{install-root}/usr/share/dbus-1/system-services
+      install -vDm644 wpa_supplicant/dbus/fi.w1.wpa_supplicant1.service %{install-root}/usr/share/dbus-1/system-services/
+    - |
+      mkdir -pv %{install-root}/usr/share/dbus-1/system.d
+      install -vDm644 wpa_supplicant/dbus/dbus-wpa_supplicant.conf %{install-root}/usr/share/dbus-1/system.d/wpa_supplicant.conf

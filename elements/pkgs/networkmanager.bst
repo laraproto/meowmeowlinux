@@ -36,6 +36,7 @@ depends:
   - pkgs/p11-kit.bst
   - pkgs/pygobject.bst
   # TODO - pkgs/modemmanager.bst
+  - pkgs/dnsmasq.bst
 
 runtime-depends:
   - pkgs/polkit.bst
