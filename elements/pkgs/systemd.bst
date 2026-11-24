@@ -20,7 +20,7 @@ build-depends:
   - pkgs/gettext.bst
   - pkgs/cmake.bst
   - pkgs/git.bst
-  - pkgs/pkgconf.bst  
+  - pkgs/pkgconf.bst
   - pkgs/acl.bst
   - pkgs/elfutils.bst
   - pkgs/lz4.bst
@@ -38,7 +38,6 @@ depends:
   - pkgs/zstd.bst
   - pkgs/linux-pam.bst
   # - pkgs/util-linux.bst # Broken
-  - pkgs/userdb.bst
   - pkgs/os-release.bst
   - pkgs/libffi.bst
   - pkgs/util-linux.bst
