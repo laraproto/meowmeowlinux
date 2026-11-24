@@ -6,3 +6,6 @@ sources:
 
 build-depends:
   - groups/autotools.bst
+
+variables:
+  make-args: prefix=%{prefix} sbindir=%{sbindir}

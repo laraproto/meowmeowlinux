@@ -9,13 +9,8 @@ build-depends:
   - groups/autotools.bst
   - pkgs/meson.bst
   - pkgs/diffutils.bst
-  - pkgs/glib.bst
   - pkgs/pkgconf.bst
-  - pkgs/libxmlb.bst
-  - pkgs/libusb.bst
   - pkgs/sqlite.bst
-  - pkgs/curl.bst
-  - pkgs/libdrm.bst
   - pkgs/polkit.bst
   - pkgs/hwdata.bst
   - pkgs/xz.bst
@@ -23,6 +18,14 @@ build-depends:
   - pkgs/python.bst
   - pkgs/gettext.bst
   - pkgs/gzip.bst
+
+depends:
+  - groups/minimum.bst
+  - pkgs/libxmlb.bst
+  - pkgs/glib.bst
+  - pkgs/curl.bst
+  - pkgs/libusb.bst
+  - pkgs/libdrm.bst
 
 variables:
   meson-local: -D docs=disabled -D plugin_uefi_capsule_splash=false

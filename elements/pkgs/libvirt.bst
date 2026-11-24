@@ -40,6 +40,12 @@ depends:
   - pkgs/gcc-libs.bst
   - pkgs/dmidecode.bst
 
+runtime-depends:
+  - pkgs/dnsmasq.bst
+  - pkgs/cloud-hypervisor.bst
+  - pkgs/dmidecode.bst
+  - pkgs/gettext.bst
+
 variables:
   meson-local: >-
     -D no_git=true
