@@ -10,11 +10,12 @@ build-depends:
 depends:
   - pkgs/linux-pam.bst
   - pkgs/openssl3.bst
+  - pkgs/libedit.bst
 
 variables:
   conf-local: >-
     --with-pid-dir=/run
-    --with-privsep-path=/var/lib/sshd
+    --with-privsep-path=/usr/share/empty.sshd
     --with-pam
   sysconfdir: /etc/ssh
 

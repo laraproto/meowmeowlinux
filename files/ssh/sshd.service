@@ -1,0 +1,15 @@
+[Unit]
+After=network.target
+Before=ssh-access.target
+Documentation=man:sshd(8)
+Wants=ssh-access.target
+
+[Service]
+Type=notify-reload
+ExecStart=/usr/bin/sshd -D
+ExecStartPre=/usr/bin/ssh-keygen -A
+KillMode=process
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

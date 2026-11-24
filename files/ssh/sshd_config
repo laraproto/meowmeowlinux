@@ -1,0 +1,4 @@
+PermitRootLogin no
+KbdInteractiveAuthentication no
+UsePAM yes
+PrintMotd no
