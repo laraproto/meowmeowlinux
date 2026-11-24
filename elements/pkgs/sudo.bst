@@ -22,6 +22,6 @@ config:
   install-commands:
     (>):
       - |
-        mkdir -pv %{install-root}/etc/sudoers.d
-        cp sudo.conf %{install-root}/etc/sudoers.d/00-meowmeowlinux
-
+        mkdir -pv %{install-root}/usr/share/factory/etc/sudoers.d
+        cp sudo.conf %{install-root}/usr/share/factory/etc/sudoers.d/00-meowmeowlinux
+        cp %{install-root}/etc/sudoers %{install-root}/usr/share/factory/etc/sudoers
