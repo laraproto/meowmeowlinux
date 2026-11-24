@@ -391,7 +391,7 @@ projects:
     pkgs/scdoc.bst:
     - ref: 24be30ef17d5ca0162f11b35258c8fa2413d556a
     pkgs/kde/extra-cmake-modules.bst:
-    - ref: 2958379fb49c71129f119ec17f88df0b5ea21550
+    - ref: f694cada1ca4cba20bbf3848b2b142ec7f6a5de5
     pkgs/libpng.bst:
     - ref: d80dd2a38a37f803cb9b6ac7b14bd6e74ddc3b654780a8380bdf93523fdb4389
     pkgs/brotli.bst:
@@ -4995,7 +4995,7 @@ projects:
     pkgs/xfontutil.bst:
     - ref: 5c92c11482e017fa7210a71b6f44e40042816209
     pkgs/kde/breeze-icons.bst:
-    - ref: 60ca51729f00b85813f01580fc9e85723245054d
+    - ref: 2c5442ef25eb53db3ca252050bac7cd00f036312
     pkgs/libnml.bst:
     - ref: 493aacf2ec9cc61a5b30d77cd55ec248f033bc74
     pkgs/libnftnl.bst:
@@ -7759,3 +7759,36 @@ projects:
         name: zvariant_utils
         version: 4.2.0
         sha: bad0294361a320b694a328460dc73add56c306150f5cb6bfafc44446120008a3
+    pkgs/kde/phonon.bst:
+    - ref: fcf587a6a59ea4d54104635c903c1999751ee923
+    pkgs/which.bst:
+    - suffix: which/which-2.25.tar.gz
+      sha256sum: 1cb83e4f702e60b8211ab5ec4c2afbab1b1dec80209456a7d2faf7584ed225ea
+    pkgs/boost.bst:
+    - ref: 9bed76128d4e46755dbe818487788c6fceb6f72b378f4daa49b7e1e600d9088d
+    pkgs/corrosion.bst:
+    - ref: 1499b14e4906a2890f5cee1547c8848db261753d
+    pkgs/kde/attica.bst:
+    - ref: 41070e4409fd8c3ce8add84a22411932c7d863d1
+    pkgs/kde/karchive.bst:
+    - ref: 2b7eb248073687419bd89e90470476b9104fd309
+    pkgs/kde/kcodecs.bst:
+    - ref: 4ad192794723344b9046afbeb5666a237cb7ea2d
+    pkgs/kde/kapidox.bst:
+    - ref: 7db469fa5e5103b45292c10b0f8c05ce98b7a68c
+    pkgs/kde/kcoreaddons.bst:
+    - ref: 19b95cd96ca7d81e392661b463dbf55b3c7a9e79
+    pkgs/kde/kconfig.bst:
+    - ref: c6cda9a6f2fe27d944c50a452a05f5211886d51b
+    pkgs/kde/kdbusaddons.bst:
+    - ref: c3b71ac02f2e6d99d1209ca5babdeccbd7638b39
+    pkgs/python/shiboken.bst:
+    - ref: f50facb83fc3dc5f3240c854668c7a6dd93871b2
+    pkgs/patchelf.bst:
+    - ref: 2b4b49d36b62690860414dd127f567be4f1f3208
+    pkgs/kde/kdnssd.bst:
+    - ref: c002fc389195753d3419f736ae6e3dc5379e1a9a
+    pkgs/kde/ki18n.bst:
+    - ref: b067e5b149e26c03af28076d01df4165366da50a
+    pkgs/kde/kguiaddons.bst:
+    - ref: afa6c3d4149c376612e1f04127d70b57f0d55798

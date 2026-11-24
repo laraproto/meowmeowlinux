@@ -54,6 +54,7 @@ kde: https://invent.kde.org/
 oberhumer: https://www.oberhumer.com/opensource/
 unicode: https://unicode.org/Public/
 qt: https://download.qt.io/archive/
+qt-git: https://code.qt.io/
 xorg: https://www.x.org/pub/individual/
 ruby: https://cache.ruby-lang.org/pub/
 openbsd: https://ftp.openbsd.org/pub/OpenBSD/
@@ -66,3 +67,4 @@ mozilla: https://archive.mozilla.org/pub/
 schmorp: http://dist.schmorp.de/
 archlinux-git: https://gitlab.archlinux.org/archlinux/packaging/packages/
 thekelleys: https://thekelleys.org.uk/git/
+docbook: https://archive.docbook.org/
