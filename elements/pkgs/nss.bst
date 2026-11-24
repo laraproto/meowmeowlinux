@@ -11,6 +11,7 @@ build-depends:
 depends:
   - pkgs/zlib.bst
   - pkgs/nspr.bst
+  - pkgs/sqlite.bst
 
 runtime-depends:
   - pkgs/p11-kit.bst
@@ -23,6 +24,7 @@ variables:
     USE_64=1
     NSS_DISABLE_GTESTS=1
     BUILD_OPT=1
+    NSS_USE_SYSTEM_SQLITE=1
 
 config:
   build-commands:
