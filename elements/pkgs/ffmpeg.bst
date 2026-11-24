@@ -1,4 +1,4 @@
-kind: cmake
+kind: autotools
 
 sources:
   - kind: tar
@@ -6,21 +6,22 @@ sources:
 
 build-depends:
   - groups/autotools.bst
+  - pkgs/pkgconf.bst
+  - pkgs/diffutils.bst
+  - pkgs/cmake.bst
 
 depends:
-  - pkgs/nasm.bst
   - pkgs/alsa-lib.bst
   - pkgs/harfbuzz.bst
   - pkgs/opus.bst
   - pkgs/libva.bst
   - pkgs/libdrm.bst
   - pkgs/openssl3.bst
-  - pkgs/nasm.bst
 
 config:
   configure-commands:
     - |
-      ./configure %{conf-local}
+      ./configure %{conf-local} %{conf-global}
 
 variables:
   conf-local: >-
@@ -30,3 +31,6 @@ variables:
     --enable-libfreetype
     --enable-libdrm
     --enable-openssl
+    --disable-x86asm
+
+  build-dir: .

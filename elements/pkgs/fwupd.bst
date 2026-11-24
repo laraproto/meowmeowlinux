@@ -10,7 +10,6 @@ build-depends:
   - pkgs/meson.bst
   - pkgs/diffutils.bst
   - pkgs/pkgconf.bst
-  - pkgs/sqlite.bst
   - pkgs/polkit.bst
   - pkgs/hwdata.bst
   - pkgs/xz.bst
@@ -26,6 +25,7 @@ depends:
   - pkgs/curl.bst
   - pkgs/libusb.bst
   - pkgs/libdrm.bst
+  - pkgs/sqlite.bst
 
 variables:
   meson-local: -D docs=disabled -D plugin_uefi_capsule_splash=false
