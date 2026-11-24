@@ -4,19 +4,18 @@ depends:
   # Bare Base
   - groups/minimum.bst
   - pkgs/systemd.bst
-  - pkgs/tmpfiles.bst
   - pkgs/dbus.bst
   - pkgs/dbus-broker.bst
   - pkgs/alus.bst
   - pkgs/uki.bst
   - pkgs/linux/kernel.bst
   - pkgs/shadow.bst
-  - pkgs/linux-pam-config.bst
   - pkgs/mesa.bst
   - pkgs/tzdata.bst
   - pkgs/networkmanager.bst
   - pkgs/fwupd.bst
   - pkgs/ca-certificates.bst
+  - targets/config.bst
 
   # Filesystems
   - pkgs/btrfs-progs.bst
@@ -37,3 +36,5 @@ depends:
   - pkgs/diffutils.bst
   - pkgs/iproute2.bst
   - pkgs/iputils.bst
+  - pkgs/strace.bst
+  - pkgs/dmidecode.bst
