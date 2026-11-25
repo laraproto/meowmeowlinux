@@ -22,6 +22,7 @@ depends:
   - pkgs/dosfstools.bst
   - pkgs/mtools.bst
   - pkgs/erofs-utils.bst
+  - pkgs/zfs.bst
 
   # Utils
   - pkgs/openssh.bst
