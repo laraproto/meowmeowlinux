@@ -7850,3 +7850,5 @@ projects:
     - ref: c5ac4db818f4a575a6ccfe0065b73ecfaba6e93e
     pkgs/qt/shadertools.bst:
     - ref: e727b6e7e5f0f3b33f6472d8fb66dff637ac2cb1
+    pkgs/qt/compat.bst:
+    - ref: c196c3ea1a6ad4b5851fb18f6033880ee60e0475
