@@ -15,7 +15,7 @@ build-depends:
   - pkgs/lxml.bst
 
 depends:
-  - pkgs/kde/qt.bst
+  - pkgs/qt/base.bst
   - pkgs/icu.bst
 
 variables:

@@ -9,6 +9,8 @@ build-depends:
   - groups/autotools.bst
   - pkgs/kde/extra-cmake-modules.bst
   - pkgs/cmake.bst
+  - pkgs/qt/declarative.bst
+  - pkgs/qt/tools.bst
 
 depends:
-  - pkgs/kde/qt.bst
+  - pkgs/qt/base.bst

@@ -11,4 +11,5 @@ build-depends:
   - pkgs/cmake.bst
 
 depends:
-  - pkgs/kde/qt.bst
+  - pkgs/qt/base.bst
+  - pkgs/qt/tools.bst

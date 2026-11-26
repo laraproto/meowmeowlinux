@@ -2,7 +2,7 @@ projects:
   meowmeowlinux:
     pkgs/linux/headers.bst:
     - ref: b249e6325837e718852515bbd5de8c9573a0dc13
-    pkgs/linux/kernel.bst:
+    pkgs/linux/base.bst:
     - ref: 2d4586e63389e6ac5bc42625789b73051085efcc
     pkgs/man-pages.bst:
     - ref: adb436b2e4471218021d86f188fb58dec3946eb8
@@ -7792,3 +7792,61 @@ projects:
     - ref: b067e5b149e26c03af28076d01df4165366da50a
     pkgs/kde/kguiaddons.bst:
     - ref: afa6c3d4149c376612e1f04127d70b57f0d55798
+    pkgs/qt/base.bst:
+    - ref: 5af1a37e31a869cd6eb8a73d82e2c71a450e6634
+    pkgs/qt/tools.bst:
+    - ref: 2bcebd46216b38bf66775a5d42b7f72c6501e686
+    - ref: 180e3ebb22bb8d82a9bfe88bba46da8c28c9f2a2
+    pkgs/litehtml.bst:
+    - ref: 9bc84b8b8d15a4e50f18b327aa30955048b441c2
+    pkgs/libjpeg.bst:
+    - ref: 7b4993786d856cbccabfc0ed2f923ba000e326cc
+    pkgs/libinput.bst:
+    - ref: 5cf833b572f5a33663888da321dce0ba1abd82a2
+    pkgs/libevdev.bst:
+    - ref: d9af2e4580297e9c14715fef06621dd39d9d8a3a
+    pkgs/mtdev.bst:
+    - ref: 9035c2225494b80b02e985fc7ee77880e0bd6993
+    pkgs/libwacom.bst:
+    - ref: d4efe9342a6da4c9b8e288d29bc19b1140d93a36
+    pkgs/zfs.bst:
+    - ref: 71a9f9578616a90c3c14bb59629fb4d31bfd68d1
+    pkgs/qt/declarative.bst:
+    - ref: 935c3c01bc74fee3b8725ae502cd67bb99e3b7e2
+    pkgs/libxcursor.bst:
+    - ref: 8ae6cf61b18ecddf26f72a07bbfbd1ea9f022c36
+    pkgs/libxcb-cursor.bst:
+    - ref: 7b0fa99aa13084a9bf7be4180066f6a74b0adef1
+    - ref: c617eee22ae5c285e79e81ec39ce96862fd3262f
+    pkgs/libxcb-render-util.bst:
+    - ref: 5293d8b6165f23b9f7a8bcc903da0e4d7a75984c
+    - ref: c617eee22ae5c285e79e81ec39ce96862fd3262f
+    pkgs/libxcb-image.bst:
+    - ref: 1abfc17b1e08e46dbdf34b4ef36097a8c307a8ec
+    - ref: c617eee22ae5c285e79e81ec39ce96862fd3262f
+    pkgs/libfyaml.bst:
+    - ref: 1ed9bae3b1e5fc57e31a14a2ea12810fdf423473
+    pkgs/libxv.bst:
+    - ref: e1cde54538060c4fd3a3d02e3d2e2b7e5da7bff9
+    pkgs/appstream.bst:
+    - ref: 4f00c1b4371dcdb419fbf9aa9e9665f2c6c638a6
+    pkgs/libxcb-keysyms.bst:
+    - ref: 85e093f14b0ade2956e0a5d1c37cfde06d8b1ba6
+    - ref: c617eee22ae5c285e79e81ec39ce96862fd3262f
+    pkgs/libxtst.bst:
+    - ref: b95aac652cd77f66c4b472aa840b30c337b77715
+    pkgs/xinput.bst:
+    - ref: b6092488058da39754ece13475aab53616397af7
+    pkgs/libxcb-wm.bst:
+    - ref: 0c6681e465c9cc7b1fbb60778ba1eaa61ab01a14
+    - ref: c617eee22ae5c285e79e81ec39ce96862fd3262f
+    pkgs/libxi.bst:
+    - ref: 9ea632ab9dce9ad6630ef7db9d1850ea3d0a2419
+    pkgs/libstemmer.bst:
+    - ref: 6389c79f91cd67ed2de3ebdcf84ec8c2d2d23c11
+    pkgs/blake3.bst:
+    - ref: f3149ec5bb5449af877ba20377a11008ff499fa2
+    pkgs/kde/plasma-wayland-protocols.bst:
+    - ref: c5ac4db818f4a575a6ccfe0065b73ecfaba6e93e
+    pkgs/qt/shadertools.bst:
+    - ref: e727b6e7e5f0f3b33f6472d8fb66dff637ac2cb1

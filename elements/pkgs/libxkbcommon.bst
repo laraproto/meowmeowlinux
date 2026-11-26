@@ -12,6 +12,8 @@ build-depends:
   - groups/autotools.bst
   - pkgs/bison.bst
   - pkgs/pkgconf.bst
+  - pkgs/bash-completion.bst
+  - pkgs/python/jinja2.bst
 
 depends:
   - pkgs/libxcb.bst
@@ -21,4 +23,4 @@ depends:
   - pkgs/xwayland.bst
 
 variables:
-  meson-local: -D enable-docs=false -D enable-x11=false
+  meson-local: -D enable-docs=false

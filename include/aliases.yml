@@ -53,8 +53,8 @@ sourcehut: https://git.sr.ht/
 kde: https://invent.kde.org/
 oberhumer: https://www.oberhumer.com/opensource/
 unicode: https://unicode.org/Public/
-qt: https://download.qt.io/archive/
-qt-git: https://code.qt.io/
+qt-dl: https://download.qt.io/archive/
+qt: https://code.qt.io/
 xorg: https://www.x.org/pub/individual/
 ruby: https://cache.ruby-lang.org/pub/
 openbsd: https://ftp.openbsd.org/pub/OpenBSD/

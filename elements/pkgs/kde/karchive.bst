@@ -10,7 +10,8 @@ build-depends:
   - pkgs/kde/extra-cmake-modules.bst
   - pkgs/cmake.bst
   - pkgs/pkgconf.bst
+  - pkgs/qt/tools.bst
 
 depends:
-  - pkgs/kde/qt.bst
+  - pkgs/qt/base.bst
   - pkgs/xz.bst
