@@ -38,3 +38,10 @@ variables:
   autogen: ./bootstrap --skip-po --no-git --gnulib-srcdir=%{build-root}/gnulib
   conf-local: >-
     --disable-cache-owner
+
+config:
+  install-commands:
+    (>):
+      - |
+        mkdir -pv %{install-root}/usr/share/factory/etc/
+        mv -v %{install-root}/etc/* %{install-root}/usr/share/factory/etc
