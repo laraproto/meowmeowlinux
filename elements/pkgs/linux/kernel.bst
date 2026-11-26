@@ -1,52 +1,15 @@
-kind: manual
-description: Linux kernel
-
-sources:
-  - kind: git_repo
-    url: kernel:linux/kernel/git/stable/linux.git
-    track: linux-rolling-stable
-  - kind: local
-    path: files/linux-config
+kind: filter
 
 build-depends:
-  - groups/autotools.bst
-  - pkgs/findutils.bst
-  - pkgs/diffutils.bst
-  - pkgs/flex.bst
-  - pkgs/m4.bst
-  - pkgs/bison.bst
-  - pkgs/bc.bst
-  - pkgs/elfutils.bst
-  - pkgs/openssl3.bst
-  - pkgs/gzip.bst
+  - pkgs/linux/base.bst
 
-depends:
-  - pkgs/linux/headers.bst
+runtime-depends:
   - pkgs/kmod.bst
-
-environment:
-  INSTALL_MOD_PATH: /buildstream-install
-  MAXJOBS: "%{max-jobs}"
+  - pkgs/linux/headers.bst
+  - groups/minimum.bst
 
 config:
-  configure-commands:
-    - |
-      make mrproper
-      cp linux-config .config
-  build-commands:
-    - make -j${MAXJOBS}
-  install-commands:
-    - |
-      mkdir -pv %{install-root}/usr
-      make modules_install INSTALL_MOD_PATH=%{install-root}/usr INSTALL_MOD_STRIP=1
-      unlink %{install-root}/usr/lib/modules/$(make -s kernelrelease)/build
-    - |
-      mkdir %{install-root}/boot
-      cp System.map %{install-root}/boot/System.map
-      cp arch/x86/boot/bzImage %{install-root}/boot/vmlinuz
-    - |
-      mkdir -p %{install-root}/usr/share/doc/
-      cp -r Documentation %{install-root}/usr/share/doc/linux
+  exclude:
+    - devel
 
-environment-nocache:
-  - MAXJOBS
+  include-orphans: True
