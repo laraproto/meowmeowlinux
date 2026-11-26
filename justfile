@@ -16,7 +16,8 @@ nspawn target: (checkout target)
 
 build-live target: (checkout target) (alus target)
     mkdir -pv live
-    systemd-repart --definitions=files/iso-repart.d live/{{target}} --el-torito=yes --empty=create --size=auto --split=true --offline=true --sector-size=512 --copy-source={{checkout}}
+    rm live/{{target}}*
+    systemd-repart --definitions=files/iso-repart.d live/{{target}}.iso --el-torito=yes --empty=create --size=auto --split=true --offline=true --sector-size=512 --copy-source={{checkout}}
 
 vm target: (build-live target)
     qemu-system-x86_64 -smp $(nproc) -m 2G -drive file=live/{{target}}.iso -m 2G -bios /usr/share/ovmf/x64/OVMF.4m.fd -M q35 -serial mon:stdio -cpu Nehalem
