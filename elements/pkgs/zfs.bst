@@ -31,3 +31,5 @@ config:
         mv -v %{install-root}/sbin/* %{install-root}/usr/bin/
         mv -v %{install-root}/lib/* %{install-root}/usr/lib/
         rmdir %{install-root}/{lib,sbin}
+      - |
+        rm -r %{install-root}/usr/share/zfs/{test-runner,zfs-tests}
