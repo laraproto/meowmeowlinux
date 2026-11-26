@@ -62,5 +62,5 @@ public:
   bst:
     split-rules:
       devel:
-        - "usr/src"
-        - "usr/lib/modules/*/build"
+        - "/usr/src/**"
+        - "/usr/lib/modules/*/build"

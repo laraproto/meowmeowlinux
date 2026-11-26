@@ -22,3 +22,12 @@ depends:
   - pkgs/util-linux.bst
   - pkgs/libtirpc.bst
   - pkgs/elfutils.bst
+
+config:
+  install-commands:
+    (>):
+      - |
+        mkdir -pv %{install-root}/usr/{bin,lib}
+        mv -v %{install-root}/sbin/* %{install-root}/usr/bin/
+        mv -v %{install-root}/lib/* %{install-root}/usr/lib/
+        rmdir %{install-root}/{lib,sbin}
