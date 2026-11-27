@@ -7784,6 +7784,10 @@ projects:
     - ref: c3b71ac02f2e6d99d1209ca5babdeccbd7638b39
     pkgs/python/shiboken.bst:
     - ref: f50facb83fc3dc5f3240c854668c7a6dd93871b2
+    pkgs/python/shiboken-generator.bst:
+    - ref: f50facb83fc3dc5f3240c854668c7a6dd93871b2
+    pkgs/python/pyside6.bst:
+    - ref: f50facb83fc3dc5f3240c854668c7a6dd93871b2
     pkgs/patchelf.bst:
     - ref: 2b4b49d36b62690860414dd127f567be4f1f3208
     pkgs/kde/kdnssd.bst:
@@ -7852,3 +7856,5 @@ projects:
     - ref: e727b6e7e5f0f3b33f6472d8fb66dff637ac2cb1
     pkgs/qt/compat.bst:
     - ref: c196c3ea1a6ad4b5851fb18f6033880ee60e0475
+    pkgs/libglvnd.bst:
+    - ref: faa23f21fc677af5792825dc30cb1ccef4bf33a6

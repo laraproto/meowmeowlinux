@@ -10,3 +10,4 @@ build-depends:
 
 depends:
   - pkgs/mesa.bst
+  - pkgs/libglvnd.bst

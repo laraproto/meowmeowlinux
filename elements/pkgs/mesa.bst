@@ -63,6 +63,7 @@ build-depends:
   - pkgs/bison.bst
   - pkgs/flex.bst
   - pkgs/pkgconf.bst
+  - pkgs/libglvnd.bst
 
 depends:
   - pkgs/python/mako.bst
@@ -90,3 +91,6 @@ variables:
     -D gallium-drivers=auto
     -D vulkan-drivers=auto
     -D video-codecs=all_free
+    -D opengl=true
+    -D egl=true
+    -D glx=dri
