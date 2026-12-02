@@ -6,9 +6,9 @@ Dumb immutable linux distro stuff in here, beware, for you may find stupid.
 
 No.
 
-## Deps and other stuff
+## Dependencies
 
-Freedesktop SDK gets really unhappy if you don't have `lzip` installed on your host system, so be sure to get that
+Ensure you have `lzip` installed on your host system, as its required for certain tar sources to be pulled.
 
 Buildstream is required here, in addition buildstream has to have requests, dulwich and tomlkit installed in it's environment, install them with the following commands:
 ```sh
