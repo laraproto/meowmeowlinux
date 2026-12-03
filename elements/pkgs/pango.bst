@@ -19,3 +19,6 @@ depends:
   - pkgs/cairo.bst
   - pkgs/fribidi.bst
   - pkgs/harfbuzz.bst
+
+variables:
+  meson-local: -D introspection=enabled

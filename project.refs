@@ -8783,3 +8783,11 @@ projects:
     - ref: ece5af2e7ffafe974c5c6ed6195000ff26a82aa5
     bootstrap/stage1/pkgconf.bst:
     - ref: f4e5305910aed8100c5b51ec4c73fd8fd1cb73a9
+    pkgs/gi-docgen.bst:
+    - ref: 3142afb34f5dee4889c92d3bc8ec2bd2aabb90b7
+    pkgs/python/typogrify.bst:
+    - ref: 3704a35b9d342e4596d5c979e941bbfb90a56fa9
+    pkgs/python/markdown.bst:
+    - ref: 27c014198021f71442301319981a3ed366ae2ad1
+    pkgs/at-spi2-core.bst:
+    - ref: 8306f40025ca7e766ce4a11fd5b281fbedc826ed
