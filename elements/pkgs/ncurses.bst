@@ -6,7 +6,6 @@ kind: autotools
 build-depends:
   - bootstrap/stage1/independent.bst
   - bootstrap/linker.bst
-  - bootstrap/stage1/pkg-config.bst
 
 sources:
   - kind: git_repo
