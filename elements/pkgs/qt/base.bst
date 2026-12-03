@@ -13,7 +13,6 @@ build-depends:
   - pkgs/pkgconf.bst
 
 depends:
-  - groups/xorg.bst
   - pkgs/wayland.bst
   - pkgs/openssl3.bst
   - pkgs/dbus-broker.bst

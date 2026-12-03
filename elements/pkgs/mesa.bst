@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:mesa/mesa
+    url: fdo:mesa/mesa
     track: mesa-*.*.*
   - kind: tar
     directory: subprojects/packagecache/syn-2.0.87
@@ -82,7 +82,13 @@ depends:
   - pkgs/libva.bst
   - pkgs/vulkan-loader.bst
   - pkgs/spirv-llvm-translator.bst
-  - groups/xorg.bst
+  - pkgs/libxcb.bst
+  - pkgs/libx11.bst
+  - pkgs/libxext.bst
+  - pkgs/libxfixes.bst
+  - pkgs/libxrandr.bst
+  - pkgs/libxshmfence.bst
+  - pkgs/libxxf86vm.bst
 
 variables:
   meson-local: >-
