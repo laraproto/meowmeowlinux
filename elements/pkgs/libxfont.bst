@@ -2,7 +2,7 @@ kind: autotools
 
 sources:
   - kind: git_repo
-    url: fdo-git:xorg/lib/libxfont.git
+    url: fdo:xorg/lib/libxfont.git
     track: libXfont2-*
 
 build-depends:

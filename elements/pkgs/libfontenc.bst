@@ -2,7 +2,7 @@ kind: autotools
 
 sources:
 - kind: git_repo
-  url: fdo-git:xorg/lib/libfontenc.git
+  url: fdo:xorg/lib/libfontenc.git
   track: libfontenc-*
 
 build-depends:

@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:mobile-broadband/ModemManager
+    url: fdo:mobile-broadband/ModemManager
     track: "*.*.*"
 
 build-depends:

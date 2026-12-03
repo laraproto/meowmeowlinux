@@ -9,10 +9,12 @@ sources:
     track: release
 
 build-depends:
-  - groups/autotools.bst
   - bootstrap/stage1/cmake.bst
 
 depends:
   - pkgs/libidn2.bst
   - pkgs/openssl3.bst
   - pkgs/ninja.bst
+  - pkgs/bash.bst
+  - pkgs/gcc.bst
+  - pkgs/coreutils.bst

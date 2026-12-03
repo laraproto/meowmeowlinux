@@ -2,7 +2,7 @@ kind: autotools
 
 sources:
   - kind: git_repo
-    url: fdo-git:fontconfig/fontconfig
+    url: fdo:fontconfig/fontconfig
     track: 2.*.*
 
 build-depends:

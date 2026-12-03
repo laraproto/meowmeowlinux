@@ -4,9 +4,9 @@ sources:
   - kind: tar
     url: mozilla:security/nss/releases/NSS_3_134_RTM/src/nss-3.134.tar.gz
   - kind: remote
-    url: archlinux-git:nss/-/raw/main/bundle.sh
+    url: archlinux:nss/-/raw/main/bundle.sh
   - kind: remote
-    url: archlinux-git:nss/-/raw/main/certdata2pem.py
+    url: archlinux:nss/-/raw/main/certdata2pem.py
 
 depends:
   - groups/minimum.bst

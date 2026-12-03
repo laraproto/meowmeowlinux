@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:upower/upower
+    url: fdo:upower/upower
     track: v*.*.*
 
 build-depends:

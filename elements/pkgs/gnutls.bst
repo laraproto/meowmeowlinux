@@ -22,7 +22,6 @@ build-depends:
   - pkgs/gzip.bst
   - pkgs/git.bst
   - pkgs/perl.bst
-  - pkgs/libidn2.bst
   - pkgs/libunistring.bst
   - pkgs/bison.bst
   - pkgs/patch.bst
@@ -37,6 +36,7 @@ depends:
   - pkgs/nettle.bst
   - pkgs/libtasn.bst
   - pkgs/p11-kit.bst
+  - pkgs/libidn2.bst
 
 variables:
   autogen: ./bootstrap --skip-po --no-git --gnulib-srcdir=gnulib && rm -r devel

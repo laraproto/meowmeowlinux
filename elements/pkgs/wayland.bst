@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:wayland/wayland
+    url: fdo:wayland/wayland
     track: 1.*.*
 
 build-depends:

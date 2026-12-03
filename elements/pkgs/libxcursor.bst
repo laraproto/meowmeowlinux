@@ -2,7 +2,7 @@ kind: autotools
 
 sources:
   - kind: git_repo
-    url: fdo-git:xorg/lib/libxcursor
+    url: fdo:xorg/lib/libxcursor
     track: libXcursor-*
 
 build-depends:

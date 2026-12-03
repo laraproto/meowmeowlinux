@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:NetworkManager/NetworkManager
+    url: fdo:NetworkManager/NetworkManager
     track: "*.*.*"
     exclude:
       - "*-*"

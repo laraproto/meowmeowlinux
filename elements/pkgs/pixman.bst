@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:pixman/pixman
+    url: fdo:pixman/pixman
     track: pixman-*.*.*
 
 build-depends:

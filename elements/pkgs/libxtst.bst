@@ -2,7 +2,7 @@ kind: autotools
 
 sources:
   - kind: git_repo
-    url: fdo-git:xorg/lib/libxtst
+    url: fdo:xorg/lib/libxtst
     track: libXtst-*
 
 build-depends:

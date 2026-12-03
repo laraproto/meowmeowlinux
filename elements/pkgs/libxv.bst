@@ -2,7 +2,7 @@ kind: autotools
 
 sources:
   - kind: git_repo
-    url: fdo-git:xorg/lib/libxv
+    url: fdo:xorg/lib/libxv
     track: libXv-*
 
 build-depends:

@@ -2,10 +2,10 @@ kind: autotools
 
 sources:
   - kind: git_repo
-    url: fdo-git:xorg/lib/libxcb-render-util
+    url: fdo:xorg/lib/libxcb-render-util
     track: xcb-util-renderutil-*
   - kind: git_module
-    url: fdo-git:xorg/util/xcb-util-m4
+    url: fdo:xorg/util/xcb-util-m4
     path: m4
 
 build-depends:

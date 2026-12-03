@@ -2,7 +2,7 @@ kind: meson
 
 sources:
 - kind: git_repo
-  url: fdo-git:xorg/lib/libxkbfile.git
+  url: fdo:xorg/lib/libxkbfile.git
   track: libxkbfile-*
 
 build-depends:

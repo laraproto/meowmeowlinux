@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:plymouth/plymouth
+    url: fdo:plymouth/plymouth
     track: "*.*.*"
 
 build-depends:

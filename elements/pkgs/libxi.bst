@@ -2,7 +2,7 @@ kind: autotools
 
 sources:
   - kind: git_repo
-    url: fdo-git:xorg/lib/libxi
+    url: fdo:xorg/lib/libxi
     track: libXi-*
 
 build-depends:

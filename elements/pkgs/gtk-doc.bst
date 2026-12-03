@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: gnome-git:GNOME/gtk-doc
+    url: gnome:GNOME/gtk-doc
     track: 1.*.*
 
 build-depends:

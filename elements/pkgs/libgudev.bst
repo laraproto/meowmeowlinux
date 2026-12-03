@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: gnome-git:GNOME/libgudev
+    url: gnome:GNOME/libgudev
     track: "*"
 
 build-depends:

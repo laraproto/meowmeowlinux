@@ -3,10 +3,10 @@ gitlab: https://gitlab.com/
 gnu-ftp: https://ftp.gnu.org/
 savannah: https://https.git.savannah.gnu.org/git/
 nongnu: https://download.savannah.nongnu.org/releases/
-gnome-git: https://gitlab.gnome.org/
+gnome: https://gitlab.gnome.org/
 gnome-ftp: https://ftp.gnome.org/pub/GNOME/
 gnome-dl: https://download.gnome.org/sources/
-fdo-git: https://gitlab.freedesktop.org/
+fdo: https://gitlab.freedesktop.org/
 fdo-ftp: https://www.freedesktop.org/software/
 sourceware: https://sourceware.org/git/
 kernel: https://git.kernel.org/pub/scm/
@@ -48,7 +48,6 @@ intra2net: https://www.intra2net.com/en/developer/
 rust: https://static.rust-lang.org/dist/
 go: https://go.dev/dl/
 invisible-mirror: https://invisible-mirror.net/archives/
-pkgconfig: https://pkgconfig.freedesktop.org/releases/
 sourcehut: https://git.sr.ht/
 kde: https://invent.kde.org/
 oberhumer: https://www.oberhumer.com/opensource/
@@ -65,6 +64,7 @@ ffmpeg: https://ffmpeg.org/releases/
 thrysoee: https://www.thrysoee.dk/
 mozilla: https://archive.mozilla.org/pub/
 schmorp: http://dist.schmorp.de/
-archlinux-git: https://gitlab.archlinux.org/archlinux/packaging/packages/
+archlinux: https://gitlab.archlinux.org/archlinux/packaging/packages/
 thekelleys: https://thekelleys.org.uk/git/
 docbook: https://archive.docbook.org/
+snowball: https://snowballstem.org/dist/

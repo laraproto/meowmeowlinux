@@ -5,11 +5,11 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: gnome-git:GNOME/glib
+    url: gnome:GNOME/glib
     track: "*.*.*"
   - kind: git_module
     path: subprojects/gvdb
-    url: gnome-git:GNOME/gvdb
+    url: gnome:GNOME/gvdb
 
 build-depends:
   - bootstrap/stage1/bash.bst
@@ -27,4 +27,3 @@ depends:
 
 variables:
   meson-local: -Dselinux=disabled
-

@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:mobile-broadband/libqmi
+    url: fdo:mobile-broadband/libqmi
     track: "*.*.*"
 
 build-depends:

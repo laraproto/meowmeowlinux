@@ -6,7 +6,7 @@ sources:
     track: "v*.*.*"
 
 build-depends:
-  - groups/cmake.bst
+  - pkgs/cmake.bst
 
 variables:
   cmake-local: -D BUILD_SHARED_LIBS=ON -D BUILD_STATIC_LIBS=OFF

@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:gstreamer/gstreamer
+    url: fdo:gstreamer/gstreamer
     track: 1.*.*
 
 build-depends:

@@ -2,8 +2,10 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: gnome-git:GNOME/pango
+    url: gnome:GNOME/pango
     track: 1.*
+    exclude:
+      - 1.9*
 
 build-depends:
   - pkgs/meson.bst

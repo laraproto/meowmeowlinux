@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:libevdev/libevdev
+    url: fdo:libevdev/libevdev
     track: libevdev-*
 
 build-depends:

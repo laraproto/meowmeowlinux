@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:dbus/dbus
+    url: fdo:dbus/dbus
     track: dbus-*
 
 build-depends:

@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:mesa/libdrm
+    url: fdo:mesa/libdrm
     track: libdrm-*.*.*
 
 build-depends:

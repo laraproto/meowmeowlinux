@@ -1,8 +1,8 @@
 kind: autotools
 
-sources: 
+sources:
   - kind: git_repo
-    url: gnome-git:GNOME/libxslt
+    url: gnome:GNOME/libxslt
     track: v*.*.*
 
 build-depends:

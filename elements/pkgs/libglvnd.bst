@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:glvnd/libglvnd
+    url: fdo:glvnd/libglvnd
     track: v1.*
 
 build-depends:

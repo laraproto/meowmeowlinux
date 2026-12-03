@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:cairo/cairo
+    url: fdo:cairo/cairo
     track: 1.*.*
 
 build-depends:

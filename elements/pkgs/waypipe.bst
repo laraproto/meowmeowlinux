@@ -2,7 +2,7 @@ kind: cargo
 
 sources:
   - kind: git_repo
-    url: fdo-git:mtoeckl/waypipe
+    url: fdo:mtoeckl/waypipe
     track: v*.*.*
 
 build-depends:

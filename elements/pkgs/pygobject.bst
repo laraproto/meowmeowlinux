@@ -2,14 +2,14 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: gnome-git:GNOME/pygobject
+    url: gnome:GNOME/pygobject
     track: "*.*"
   - kind: git_repo
     url: github:python/pythoncapi-compat
     track: main
     directory: pythoncapi-compat
   - kind: git_repo
-    url: gnome-git:GNOME/gobject-introspection-tests
+    url: gnome:GNOME/gobject-introspection-tests
     track: main
     directory: gobject-introspection-tests
 

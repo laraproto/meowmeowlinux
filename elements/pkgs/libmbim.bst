@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:mobile-broadband/libmbim
+    url: fdo:mobile-broadband/libmbim
     track: "*.*.*"
 
 build-depends:

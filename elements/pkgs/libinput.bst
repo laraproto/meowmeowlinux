@@ -2,7 +2,7 @@ kind: meson
 
 sources:
   - kind: git_repo
-    url: fdo-git:libinput/libinput
+    url: fdo:libinput/libinput
     track: 1.*
     exclude:
       - 1.*.9*
