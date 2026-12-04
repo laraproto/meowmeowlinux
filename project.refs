@@ -8791,3 +8791,76 @@ projects:
     - ref: 27c014198021f71442301319981a3ed366ae2ad1
     pkgs/at-spi2-core.bst:
     - ref: 8306f40025ca7e766ce4a11fd5b281fbedc826ed
+    pkgs/kde/konsole.bst:
+    - ref: 5665f691b34991adf3edb1ef503b8cf36bac834e
+    pkgs/qt/multimedia.bst:
+    - ref: 1469cb18a238c2f3c442cc1a66e75a1dbf55e717
+    pkgs/kde/kinfocenter.bst:
+    - ref: d3896473584bce73b3de3db8d4aab691342b8a80
+    pkgs/kde/kiconthemes.bst:
+    - ref: 65ef4f83a9f0eeb622dc26be6ac7f78b59d031cc
+    pkgs/kde/ksvg.bst:
+    - ref: 323b6ebc91ce0cef505a0203e52d1cb90c6f9bad
+    pkgs/qt/svg.bst:
+    - ref: ce2d9787bf7c6e4d9ab79b33b99ebbcfec7aef00
+    pkgs/kde/plasma-disks.bst:
+    - ref: fdf30a1fd9b0a5020a92cd05606a897d1e5ffacf
+    pkgs/kde/knewstuff.bst:
+    - ref: 1e03ef1e33b85709860c11356a77db0660921d5b
+    pkgs/kde/kirigami.bst:
+    - ref: 8dc2b409e13c4988105fb692b68e191cb52266f7
+    pkgs/kde/kcolorscheme.bst:
+    - ref: 173e530a2b3c7f9dfeef8296500c35c3b616bede
+    pkgs/kde/kio.bst:
+    - ref: 4a93c0a703bd132da1628b73c22f4a5a08ae988f
+    pkgs/kde/knotifications.bst:
+    - ref: 861007eae4ef3204fbbe545559c2e9f2d4fa2a1c
+    pkgs/kde/solid.bst:
+    - ref: 368e1270e4df5e1a5fa592c040efdfaa6de48799
+    pkgs/kde/kservice.bst:
+    - ref: db76d6a61922c2d2b6977615f7c148c17df53bac
+    pkgs/kde/kcmutils.bst:
+    - ref: 7347a7c82155bbc94823929746ecec1274b551b0
+    pkgs/kde/kpackage.bst:
+    - ref: 3f80ac24684807f251f4e6a845d65a09ad682251
+    pkgs/libcanberra.bst:
+    - ref: c2b671e67e0c288a69fc33dc1b6f1b534d07882c2aceed37004bf48c601afa72
+    pkgs/kde/kwidgetsaddons.bst:
+    - ref: b2f2294e55f317a8c8415b1460ee127e4836ee06
+    pkgs/libvorbis.bst:
+    - ref: 0657aee69dec8508a0011f47f3b69d7538e9d262
+    pkgs/kde/kcrash.bst:
+    - ref: 125e7bc55c160c648e834056f576880d3d4ec360
+    pkgs/kde/kwindowsystem.bst:
+    - ref: 870fed584663656db8b5e3d4ec1a7048b5eff25f
+    pkgs/kde/kbookmarks.bst:
+    - ref: ce5e8a6379b11483af77c841a16e564deb0418f0
+    pkgs/kde/kcompletion.bst:
+    - ref: 651807ca5d483f3ed4a04035c8966f4f9cb444a8
+    pkgs/kde/kitemviews.bst:
+    - ref: 4a8558da91337824c5affaab92315af4349fb952
+    pkgs/kde/kjobwidgets.bst:
+    - ref: ffa544437d34110630799207747ee5b048d95704
+    pkgs/kde/kconfigwidgets.bst:
+    - ref: 804aca8f31f19cd12c2f7900cd994d61e16ab655
+    pkgs/kde/kxmlgui.bst:
+    - ref: 96a38f7f5d175b31b70aa1f9f71044b42533a5d1
+    pkgs/kde/kglobalaccel.bst:
+    - ref: 6be6a98948660073efeb9ed58da0147613cf42fe
+    pkgs/kde/kauth.bst:
+    - ref: 359cfa4bae52719101a28a31933249b090b3a3f1
+    pkgs/kde/knotifyconfig.bst:
+    - ref: 51b1c799b9606442e4ab24cc7b126a3522a945ab
+    pkgs/kde/ktextwidgets.bst:
+    - ref: 7b7fc2851f61ae1fe3115f084692e84db7861680
+    pkgs/kde/kparts.bst:
+    - ref: 8b0a1513c9ae213838cf5022f9be9c88667d414a
+    pkgs/qt/speech.bst:
+    - ref: 2ac0e41b5f1edbc5bcf75b817a371daa2fac7220
+    pkgs/kde/sonnet.bst:
+    - ref: f669e380c1fd1018b6235a9518cb82f183394527
+    pkgs/aspell.bst:
+    - suffix: aspell/aspell-0.60.8.3.tar.gz
+      sha256sum: 0534eae11132405120d11e46bf595bd5dd189bc124ba77a5dd6aae861b48a162
+    pkgs/kde/kpty.bst:
+    - ref: fab7ace29774fc6cd34ffe9635045681a81bad9f

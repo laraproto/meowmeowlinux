@@ -6,9 +6,9 @@ sources:
 
 build-depends:
   - groups/autotools.bst
-  - pkgs/libtool.bst
   - pkgs/pkgconf.bst
 
 depends:
   - groups/minimum.bst
+  - pkgs/libtool.bst
   - pkgs/libvorbis.bst
