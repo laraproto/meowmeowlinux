@@ -8,7 +8,7 @@ sources:
     url: github:util-linux/util-linux
     track: v*.*.*
     exclude:
-    - "*-*"
+      - "*-*"
 
 build-depends:
   - groups/autotools.bst
@@ -22,6 +22,9 @@ build-depends:
   - pkgs/findutils.bst
   - pkgs/meson.bst
   - pkgs/python/sphinx.bst
+
+depends:
+  - pkgs/libxcrypt.bst
 
 variables:
   # Permissions appear broken inside of a buildstream sandbox

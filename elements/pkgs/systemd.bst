@@ -37,7 +37,7 @@ depends:
   - pkgs/bzip2.bst
   - pkgs/zstd.bst
   - pkgs/linux-pam.bst
-  # - pkgs/util-linux.bst # Broken
+  - pkgs/util-linux.bst
   - pkgs/os-release.bst
   - pkgs/libffi.bst
   - pkgs/util-linux.bst
