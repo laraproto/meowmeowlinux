@@ -22,7 +22,6 @@ build-depends:
   - pkgs/bash-completion.bst
   - pkgs/pkgconf.bst
   - pkgs/asciidoctor.bst
-  - pkgs/systemd-stage1.bst
 
 depends:
   - pkgs/libxcrypt.bst
