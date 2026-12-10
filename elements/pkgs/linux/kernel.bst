@@ -7,6 +7,7 @@ runtime-depends:
   - pkgs/kmod.bst
   - pkgs/linux/headers.bst
   - groups/minimum.bst
+  - pkgs/findutils.bst
 
 config:
   exclude:
