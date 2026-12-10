@@ -12,5 +12,5 @@ build-depends:
   - pkgs/cmake.bst
 
 variables:
-  cmake-local:
-    -D OPUS_DNN=OFF
+  cmake-local: -D OPUS_DNN=OFF
+    -D OPUS_BUILD_SHARED_LIBRARY=ON

@@ -17,3 +17,4 @@ depends:
   - pkgs/libdrm.bst
   - pkgs/libgudev.bst
   - pkgs/libogg.bst
+  - pkgs/opus.bst

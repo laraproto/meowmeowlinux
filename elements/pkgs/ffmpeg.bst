@@ -32,5 +32,8 @@ variables:
     --enable-libdrm
     --enable-openssl
     --disable-x86asm
+    --enable-shared
+    --disable-static
+    --prefix=%{prefix}
 
   build-dir: .

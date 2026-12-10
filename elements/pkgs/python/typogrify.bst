@@ -8,3 +8,6 @@ sources:
 build-depends:
   - groups/python.bst
   - pkgs/python/hatchling.bst
+
+runtime-depends:
+  - pkgs/python/smartypants.bst

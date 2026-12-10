@@ -7,10 +7,12 @@ sources:
 
 build-depends:
   - groups/autotools.bst
-  - groups/python.bst
   - pkgs/glib.bst
   - pkgs/pkgconf.bst
   - pkgs/meson.bst
+
+depends:
+  - groups/python.bst
   - pkgs/python/jinja2.bst
   - pkgs/python/markdown.bst
   - pkgs/python/markupsafe.bst
