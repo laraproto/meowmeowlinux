@@ -14,33 +14,33 @@ build-depends:
   - pkgs/findutils.bst
   - pkgs/gperf.bst
   - pkgs/python/jinja2.bst
-  - pkgs/python/pefile.bst # Is also a runtime dependency
   - pkgs/python/elfutils.bst
   - pkgs/python.bst
   - pkgs/gettext.bst
   - pkgs/cmake.bst
   - pkgs/git.bst
   - pkgs/pkgconf.bst
-  - pkgs/acl.bst
-  - pkgs/elfutils.bst
-  - pkgs/lz4.bst
-  - pkgs/pcre2.bst
-  - pkgs/kmod.bst
-  - pkgs/libidn2.bst
   - pkgs/rsync.bst
-  - pkgs/xz.bst
   - pkgs/curl.bst
+  - pkgs/qrencode.bst
 
 depends:
+  - pkgs/elfutils.bst
+  - pkgs/acl.bst
   - pkgs/zstd.bst
   - pkgs/openssl3.bst
   - pkgs/bzip2.bst
   - pkgs/zstd.bst
   - pkgs/linux-pam.bst
-  - pkgs/util-linux.bst
   - pkgs/os-release.bst
   - pkgs/libffi.bst
   - pkgs/util-linux.bst
+  - pkgs/python/pefile.bst
+  - pkgs/lz4.bst
+  - pkgs/xz.bst
+  - pkgs/pcre2.bst
+  - pkgs/kmod.bst
+  - pkgs/libidn2.bst
 
 runtime-depends:
   - pkgs/gcc-libs.bst
@@ -54,3 +54,7 @@ variables:
     -D repart=enabled
     -D sysupdate=enabled
     -D sysupdated=enabled
+    -D first-boot-full-preset=true
+
+environment:
+  SOURCE_DATE_EPOCH: 1767225600 # Start of 2026.

@@ -10,7 +10,7 @@ sources:
 build-depends:
   - groups/autotools.bst
   - pkgs/linux/headers.bst
-  - pkgs/systemd.bst
+  - pkgs/systemd-stage1.bst
   - pkgs/autoconf.bst
   - pkgs/m4.bst
   - pkgs/diffutils.bst
