@@ -13,6 +13,9 @@ checkout target: (build target)
     cp -rva {{checkout}}/etc {{checkout}}/usr/share/factory/etc
     # Run depmod
     export KERNEL_VERSION="$(basename "$(find {{checkout}}/usr/lib/modules -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n1)")" && depmod -b {{checkout}} "$KERNEL_VERSION" -a
+    # Add setuid/setgid
+    chmod 4755 {{checkout}}/usr/bin/sudo
+    chmod 4755 {{checkout}}/usr/bin/su
     echo Checked out at {{checkout}}
 
 nspawn target: (checkout target)
