@@ -31,4 +31,4 @@ config:
   build-commands:
     - cargo build --release
   install-commands:
-    - install -vDm 755 target/release/cloud-hypervisor %{install-root}/usr/bin
+    - install -vDm 755 target/release/cloud-hypervisor %{install-root}/usr/bin/cloud-hypervisor
