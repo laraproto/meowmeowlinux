@@ -69,7 +69,7 @@ projects:
     - suffix: tar/tar-1.35.tar.xz
       sha256sum: 4d62ff37342ec7aed748535323930c7cf94acf71c3591882b26a7ea50f3edc16
     pkgs/systemd.bst:
-    - ref: 8cc40e0c5e9234bf45084751ac53b1fbfe70b492
+    - ref: 63511d7283d7d0e2a2fc28075481afaf1a7be8f5
     bootstrap/stage1/help2man.bst:
     - suffix: help2man/help2man-1.49.3.tar.xz
       sha256sum: 4d7e4fdef2eca6afe07a2682151cea78781e0a4e8f9622142d9f70c083a2fd4f
@@ -4617,7 +4617,7 @@ projects:
     pkgs/openssh.bst:
     - ref: a9dc9565dffe8640f64d863cd29a32bc4a3dbdec0566a7fc44c5d6ee767d5f39
     pkgs/systemd-stage1.bst:
-    - ref: 8cc40e0c5e9234bf45084751ac53b1fbfe70b492
+    - ref: 63511d7283d7d0e2a2fc28075481afaf1a7be8f5
     pkgs/shadow.bst:
     - ref: 7188fbf46f397ab40d2e77d6f0bb8ebbe479cc0c
     pkgs/plymouth.bst:
@@ -8864,3 +8864,111 @@ projects:
       sha256sum: 0534eae11132405120d11e46bf595bd5dd189bc124ba77a5dd6aae861b48a162
     pkgs/kde/kpty.bst:
     - ref: fab7ace29774fc6cd34ffe9635045681a81bad9f
+    pkgs/qt/graphs.bst:
+    - ref: 61f6e5b230d1e47436692560e55d810905381368
+    pkgs/pulseaudio.bst:
+    - ref: 1f020889c9aa44ea0f63d7222e8c2b62c3f45f68
+    pkgs/pipewire.bst:
+    - ref: d3069f761fe7d6e54980d55d59de22ce8cdf6bb4
+    pkgs/libsndfile.bst:
+    - ref: 72f6af15e8f85157bd622ed45b979025828b7001
+    pkgs/autogen.bst:
+    - suffix: autogen/rel5.18.16/autogen-5.18.16.tar.xz
+      sha256sum: f8a13466b48faa3ba99fe17a069e71c9ab006d9b1cfabe699f8c60a47d5bb49a
+    pkgs/guile.bst:
+    - suffix: guile/guile-3.0.12.tar.xz
+      sha256sum: 3054cf7d383eb94c3e197e0cfb1389c3da07d2259a918a4166eb257badba5359
+    pkgs/bdw-gc.bst:
+    - ref: 4fab5386df64466b2b61fc7209bef033cad1e6cc
+    pkgs/guile2.bst:
+    - ref: be64a3e6a80ff30ce4c411763245a4c42099fad0
+    pkgs/guile3.bst:
+    - suffix: guile/guile-3.0.12.tar.xz
+      sha256sum: 3054cf7d383eb94c3e197e0cfb1389c3da07d2259a918a4166eb257badba5359
+    pkgs/kde/plasma-desktop.bst:
+    - ref: 01c1dbab35ac4c89d0235ef0420924f2c8b0f6ad
+    pkgs/kde/krunner.bst:
+    - ref: aa1bc8b082a1931bafcee43cde79659759b426b0
+    pkgs/kde/kitemmodels.bst:
+    - ref: 6df7110f25ad8645bcab19b2cc8e14ef7df9af66
+    pkgs/kde/plasma5support.bst:
+    - ref: 7bbdf85fa45ffb23e146f0bed82bb66e86c1639e
+    pkgs/kde/kidletime.bst:
+    - ref: 099e8c600e81a038b201a17139ce41dab4bb8681
+    pkgs/kde/kholidays.bst:
+    - ref: 9c2b606967cb0edb9574edfef8ab772fc5a45912
+    pkgs/kde/kunitconversion.bst:
+    - ref: ef6e3a3c87357b76647e87b6d448d248c158bcef
+    pkgs/kde/kpipewire.bst:
+    - ref: fc3434f7e02db388d30b6df24880c621fc1d7082
+    pkgs/kde/libplasma.bst:
+    - ref: 3e0d12038f6e78a8f5f7cefeb1b1a7e5bd969f0c
+    pkgs/kde/kdoctools.bst:
+    - ref: a57bb594f85d618efed4f0c45971e9e88279f559
+    pkgs/kde/plasma-activities.bst:
+    - ref: b26e1b5008724fcccb8677260253bfaf404a2c9c
+    pkgs/kde/plasma-activities-stats.bst:
+    - ref: eeb9d4f4c002c7fd66b81569e49d749cfa46eaea
+    pkgs/kde/polkit-qt.bst:
+    - ref: 328a4c8615c7207e1297b776026657a77c6a71b6
+    pkgs/kde/plasma-workspace.bst:
+    - ref: 11d97cc50dbfdbaead5b41d2145e26e1e4735d6f
+    pkgs/qt/location.bst:
+    - ref: ac00f88efcf149323e8cc85f19533ce22c7fccf7
+    pkgs/qt/positioning.bst:
+    - ref: b0b491fa5883e18cbb22145f6c4f295f41f6e3be
+    pkgs/qt/qcoro.bst:
+    - ref: 98f23d8d8d67e9e24217d268927faec97c713fb0
+    pkgs/qt/websockets.bst:
+    - ref: 130f50637124ac4c490185bbc44ebed358cb36c0
+    pkgs/kde/kwallet.bst:
+    - ref: 27cd04696d8ce0f9b8b2ed0f7676ae3685ea7365
+    pkgs/kde/kstatusnotifieritem.bst:
+    - ref: a3fb5ac54c81b29d544978f85084ed5e3d762d1d
+    pkgs/kde/prison.bst:
+    - ref: 417b76ac4b78bb3f95b19111bf98179cd8fc59e0
+    pkgs/kde/kded.bst:
+    - ref: 5b4b4cabc2f2a8e7470784f8a8006ba124264eed
+    pkgs/kde/kdeclarative.bst:
+    - ref: f886f20a60425af303a28dc960166358b283f9aa
+    pkgs/kde/ktexteditor.bst:
+    - ref: b729072096847ede21a6f62e4ad0159aa00dbd57
+    pkgs/qrencode.bst:
+    - ref: 715e29fd4cd71b6e452ae0f4e36d917b43122ce8
+    pkgs/dmtx.bst:
+    - ref: 500d7af6106713610a0f8b2d96aefa81912b96bc
+    pkgs/kde/qca.bst:
+    - ref: c7de7c95043b7af1846cd55058474cff4508bb6c
+    pkgs/zxing.bst:
+    - ref: f2eb9fdb58d06d0297f6ef739e24dc6253d34f07
+    - ref: 55541e139e62b9209b71cd9b0ba9010cec28b1d9
+    pkgs/stb.bst:
+    - ref: 6b5799bae8a1fe3792691ef4b72ae26434c3e799
+    pkgs/kde/syntax-highlighting.bst:
+    - ref: 3b10888aaaedb01b3c2171a098c5768c467b981c
+    pkgs/libsecret.bst:
+    - ref: 4941c2f3088eb0ea4a180737b02e22320b8ff7a7
+    pkgs/python/smartypants.bst:
+    - ref: f1266cfbe42c7f85d96c329d4b8a1dba017f3efa
+    pkgs/kde/kwayland.bst:
+    - ref: 098f730fc9fe5bb70a4a9d0cfc59980678527606
+    pkgs/kde/kscreen.bst:
+    - ref: f8ad887742b8e4b07c48ae5308de405758d7dbad
+    pkgs/kde/libkscreen.bst:
+    - ref: 75c95403e97e1e2d90eefadcee4bf3a064ab6039
+    pkgs/kde/layer-shell-qt.bst:
+    - ref: 034a61bc3d1dce51906803eeaa8752abff4c297c
+    pkgs/lvm.bst:
+    - ref: 78606201edbdb0d1a47d622dd4a58fd52aaae4a1
+    pkgs/python/pyudev.bst:
+    - ref: 65f292d491ea9e3edbb372365b8ed098b1735214
+    pkgs/python/dbus.bst:
+    - ref: 3036add0105162cf7ca40b1bc8020e47fab7434d
+    pkgs/xfsprogs.bst:
+    - ref: e02d0a8efd81d454481641c9bd5680b5febb1261
+    pkgs/libinih.bst:
+    - ref: 611ab51f8dd7ec583543815b0de693495045fbf8
+    pkgs/liburcu.bst:
+    - ref: bbc6bc94901aebe6380e4e798858b995a8d3fd5d
+    pkgs/zram-generator.bst:
+    - ref: c2685d18e596c5843b7d9027f6b8379168d753dc
