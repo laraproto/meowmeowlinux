@@ -9,6 +9,10 @@ build target:
 
 checkout target: (build target)
     bst artifact checkout --directory {{checkout}} targets/{{target}}.bst
+    # Create factory/etc
+    cp -rva {{checkout}}/etc {{checkout}}/usr/share/factory/etc
+    # Run depmod
+    export KERNEL_VERSION="$(basename "$(find {{checkout}}/usr/lib/modules -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n1)")" && depmod -b {{checkout}} "$KERNEL_VERSION" -a
     echo Checked out at {{checkout}}
 
 nspawn target: (checkout target)
@@ -16,12 +20,11 @@ nspawn target: (checkout target)
 
 build-live target: (checkout target) (alus target)
     mkdir -pv live
-    rm live/{{target}}*
-    systemd-repart --definitions=files/iso-repart.d live/{{target}}.iso --el-torito=yes --empty=create --size=auto --split=true --offline=true --sector-size=512 --copy-source={{checkout}}
+    rm -f live/{{target}}* 
+    unshare --user --map-root-user systemd-repart --definitions=files/iso-repart.d live/{{target}}.iso --el-torito=yes --empty=create --size=auto --split=true --offline=true --copy-source={{checkout}}
 
 vm target: (build-live target)
     qemu-system-x86_64 -smp $(nproc) -m 2G -drive file=live/{{target}}.iso -bios /usr/share/ovmf/x64/OVMF.4m.fd -M q35 -serial mon:stdio -cpu Nehalem
 
 alus target: (checkout target)
-    alus --repo .alus --usr {{checkout}}/usr commit
-
+    unshare --user --map-root-user alus --repo .alus --usr {{checkout}}/usr commit
