@@ -39,10 +39,13 @@ config:
   install-commands:
     (>):
       - |
-        mv %{install-root}/usr/sbin/* %{install-root}/usr/bin/
-        rmdir %{install-root}/usr/sbin
+        mv -v %{install-root}/usr/sbin/* %{install-root}/usr/bin/
+        rmdir -v %{install-root}/usr/sbin
       - |
-        rm %{install-root}/usr/bin/newgrp
-        rm %{install-root}/usr/bin/nologin
-        rm %{install-root}/usr/bin/vigr
-        rm %{install-root}/usr/bin/vipw
+        rm -v %{install-root}/usr/bin/newgrp
+        rm -v %{install-root}/usr/bin/nologin
+        rm -v %{install-root}/usr/bin/vigr
+        rm -v %{install-root}/usr/bin/vipw
+        rm -v %{install-root}/usr/bin/chfn
+        rm -v %{install-root}/usr/bin/chsh
+        rm -v %{install-root}/usr/bin/login
