@@ -1,0 +1,7 @@
+Description = "Creating tmpfiles"
+Exec = "/usr/share/alus/hooks/tmpfiles.sh"
+
+[Permissions]
+"usr" = "ro"
+"etc" = "rw"
+"var" = "rw"

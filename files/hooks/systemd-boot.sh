@@ -1,5 +1,8 @@
 #!/bin/bash
 
+exit 0
+
+source /usr/lib/os-release
 source /etc/os-release
 
 echo "Checking if bootloader installed..."
@@ -8,8 +11,9 @@ if ! bootctl is-installed; then
     bootctl install
 fi;
 
-LOADER_ENTRY = $(bootctl --print-boot-path)/loader/entries/${ALUS_COMMIT_HASH}.conf
+LOADER_ENTRY=$(bootctl --print-boot-path)/loader/entries/${ALUS_COMMIT_HASH}.conf
 if [ ! -e $LOADER_ENTRY ]; then
+mkdir -pv $(bootctl --print-boot-path)/loader/entries/
 cat << EOF > $LOADER_ENTRY
 title   ${PRETTY_NAME} (${ALUS_COMMIT_HASH})
 linux   /vmlinuz-${ALUS_COMMIT_HASH}

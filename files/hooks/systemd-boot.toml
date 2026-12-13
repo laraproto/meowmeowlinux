@@ -3,4 +3,5 @@ Exec = "/usr/share/alus/hooks/systemd-boot.sh"
 
 [Permissions]
 "usr" = "ro"
+"etc" = "ro"
 "boot" = "rw"

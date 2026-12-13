@@ -6,3 +6,4 @@ depends:
   - pkgs/linux-pam-config.bst
   - pkgs/tmpfiles.bst
   - pkgs/systemd-preset.bst
+  - pkgs/alus-config.bst

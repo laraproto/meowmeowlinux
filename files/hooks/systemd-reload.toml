@@ -1,0 +1,8 @@
+Description = "Reloading systemd"
+Exec = "/usr/share/alus/hooks/systemd-reload.sh"
+
+[Permissions]
+"usr" = "ro"
+"etc" = "rw"
+"var" = "rw"
+"run" = "rw"
