@@ -4,6 +4,8 @@ sources:
   - kind: git_repo
     url: kde:frameworks/karchive
     track: v6*
+    exclude:
+      - "*rc*"
 
 build-depends:
   - groups/autotools.bst

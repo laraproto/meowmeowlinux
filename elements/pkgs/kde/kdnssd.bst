@@ -4,6 +4,8 @@ sources:
   - kind: git_repo
     url: kde:frameworks/kdnssd
     track: v6*
+    exclude:
+      - "*rc*"
 
 build-depends:
   - groups/autotools.bst

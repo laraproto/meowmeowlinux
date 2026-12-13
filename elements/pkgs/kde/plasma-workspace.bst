@@ -16,6 +16,7 @@ depends:
   - pkgs/qt/location.bst
   - pkgs/qt/svg.bst
   - pkgs/qt/qcoro.bst
+  - pkgs/qt/wayland.bst
   - pkgs/kde/karchive.bst
   - pkgs/kde/kauth.bst
   - pkgs/kde/kcoreaddons.bst
@@ -48,3 +49,16 @@ depends:
   - pkgs/kde/kwayland.bst
   - pkgs/kde/plasma-activities-stats.bst
   - pkgs/kde/kscreen.bst
+  - pkgs/kde/networkmanager-qt.bst
+  - pkgs/kde/kwin.bst
+  - pkgs/kde/union.bst
+  - pkgs/kde/polkit-qt.bst
+  - pkgs/kde/libksysguard.bst
+  - pkgs/libice.bst
+  - pkgs/kde/baloo.bst
+  - pkgs/appstream.bst
+  - pkgs/accountsservice.bst
+  - pkgs/kde/kquickcharts.bst
+  - pkgs/kde/kirigamiaddons.bst
+  - pkgs/kde/kioextras.bst
+  - pkgs/kde/kuserfeedback.bst

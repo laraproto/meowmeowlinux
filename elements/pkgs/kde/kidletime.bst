@@ -2,8 +2,10 @@ kind: cmake
 
 sources:
   - kind: git_repo
-    url: kde:plasma/kidletime
+    url: kde:frameworks/kidletime
     track: v6.*
+    exclude:
+      - "*rc*"
 
 build-depends:
   - groups/autotools.bst
