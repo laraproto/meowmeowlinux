@@ -58,4 +58,6 @@ public:
   bst:
     split-rules:
       libs:
-        - "%{libdir}/libgcc_s*"
+        - "%{libdir}/lib*.so*"
+        - "%{libdir}/locale"
+        - "%{libdir}/gconv"

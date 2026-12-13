@@ -33,6 +33,3 @@ config:
         rmdir %{install-root}/{lib,sbin}
       - |
         rm -r %{install-root}/usr/share/zfs/{test-runner,zfs-tests}
-      # WORLD REBUILD: This should be a gcc thing, not a zfs thing!
-      - |
-        cp -av /usr/lib/libatomic* %{install-root}/usr/lib/
