@@ -7,3 +7,4 @@ depends:
   - pkgs/ncurses.bst
   - pkgs/glibc.bst
   - pkgs/kmod.bst
+  - pkgs/zfs.bst

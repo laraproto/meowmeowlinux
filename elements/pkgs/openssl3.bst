@@ -5,7 +5,7 @@ sources:
     url: github:openssl/openssl
     track: openssl-3.*.*
     exclude:
-    - openssl-*-*
+      - openssl-*-*
 
 build-depends:
   - groups/autotools.bst
@@ -16,4 +16,4 @@ depends:
 config:
   configure-commands:
     - |
-      ./Configure --prefix=%{prefix} --libdir=lib
+      ./Configure --prefix=%{prefix} --libdir=lib --openssldir=/etc/ssl

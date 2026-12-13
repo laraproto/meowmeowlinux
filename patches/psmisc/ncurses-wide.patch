@@ -1,0 +1,23 @@
+Submitted by:            Taxrosdev
+Date:                    2026-12-11
+Description:             Fixes ncurses search paths
+--- a/configure.ac
++++ b/configure.ac
+@@ -103,9 +103,11 @@
+ fi
+ 
+ dnl Checks for libraries.
+ AC_CHECK_LIB([tinfo], [tgetent], [TERMCAP_LIB=-ltinfo],
+-  [ AC_CHECK_LIB([ncurses], [tgetent], [TERMCAP_LIB=-lncurses],
+-    [ AC_CHECK_LIB([termcap], [tgetent], [TERMCAP_LIB=-ltermcap], 
+-      [ AC_MSG_ERROR([Cannot find tinfo, ncurses or termcap libraries])
+-      ] )
++  [ AC_CHECK_LIB([ncursesw], [tgetent], [TERMCAP_LIB=-lncursesw],
++    [ AC_CHECK_LIB([ncurses], [tgetent], [TERMCAP_LIB=-lncurses],
++      [ AC_CHECK_LIB([termcap], [tgetent], [TERMCAP_LIB=-ltermcap],
++        [ AC_MSG_ERROR([Cannot find tinfo, ncurses or termcap libraries])
++        ] )
++      ] )
+     ] )
+   ] )
+ AC_SUBST([TERMCAP_LIB])

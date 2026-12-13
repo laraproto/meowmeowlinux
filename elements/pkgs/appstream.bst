@@ -23,6 +23,7 @@ depends:
   - pkgs/systemd.bst
   - pkgs/wayland.bst
   - pkgs/gettext.bst
+  - pkgs/qt/base.bst
 
 variables:
   meson-local: -D stemming=false -D man=false -D apidocs=false

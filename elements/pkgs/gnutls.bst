@@ -22,7 +22,7 @@ build-depends:
   - pkgs/gzip.bst
   - pkgs/git.bst
   - pkgs/perl.bst
-  - pkgs/libunistring.bst
+  - pkgs/libunistring.bst # TODO: WORLD REBUILD This needs to be a runtime dep aswell
   - pkgs/bison.bst
   - pkgs/patch.bst
   - pkgs/findutils.bst
@@ -41,3 +41,8 @@ depends:
 variables:
   autogen: ./bootstrap --skip-po --no-git --gnulib-srcdir=gnulib && rm -r devel
   conf-local: --without-included-libtasn1
+
+config:
+  install-commands:
+    (>):
+      - rm %{install-root}/usr/share/info/dir

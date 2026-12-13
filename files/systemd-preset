@@ -1,2 +1,12 @@
 disable virtproxyd.service
 enable virtproxyd.socket
+
+disable systemd-networkd-wait-online.service
+enable NetworkManager-wait-online.service
+
+disable libvirtd.service
+disable libvirtd.socket
+disable libvirtd-tls.socket
+disable libvirtd-ro.socket
+disable libvirtd-admin.socket
+disable libvirtd-tcp.socket

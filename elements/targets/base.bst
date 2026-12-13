@@ -7,7 +7,6 @@ depends:
   - pkgs/dbus.bst
   - pkgs/dbus-broker.bst
   - pkgs/alus.bst
-  - pkgs/uki.bst
   - pkgs/linux/kernel.bst
   - pkgs/shadow.bst
   - pkgs/mesa.bst
@@ -16,13 +15,19 @@ depends:
   - pkgs/fwupd.bst
   - pkgs/ca-certificates.bst
   - targets/config.bst
+  - pkgs/dracut.bst
+  - pkgs/initramfs.bst
+  - pkgs/live-uki.bst
 
   # Filesystems
   - pkgs/btrfs-progs.bst
+  - pkgs/xfsprogs.bst
   - pkgs/dosfstools.bst
   - pkgs/mtools.bst
   - pkgs/erofs-utils.bst
   - pkgs/zfs.bst
+  - pkgs/lvm.bst
+  #- pkgs/samba.bst
 
   # Utils
   - pkgs/openssh.bst
@@ -39,3 +44,10 @@ depends:
   - pkgs/iputils.bst
   - pkgs/strace.bst
   - pkgs/dmidecode.bst
+  - pkgs/nano.bst
+  - pkgs/which.bst
+  - pkgs/procps-ng.bst
+  #- pkgs/psmisc.bst
+  #- pkgs/pciutils.bst
+  #- pkgs/lm-sensors.bst
+  - pkgs/samba.bst

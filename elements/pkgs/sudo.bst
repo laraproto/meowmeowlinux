@@ -11,6 +11,7 @@ build-depends:
   - groups/autotools.bst
 
 depends:
+  - groups/minimum.bst
   - pkgs/openssl3.bst
   - pkgs/libaudit.bst
   - pkgs/linux-pam.bst
@@ -25,4 +26,3 @@ config:
         mkdir -pv %{install-root}/usr/share/factory/etc/sudoers.d
         cp sudo.conf %{install-root}/usr/share/factory/etc/sudoers.d/00-meowmeowlinux
         cp %{install-root}/etc/sudoers %{install-root}/usr/share/factory/etc/sudoers
-        chmod u+s %{install-root}/usr/bin/sudo

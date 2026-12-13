@@ -20,3 +20,4 @@ depends:
   - pkgs/gpgme.bst
   - pkgs/libseccomp.bst
   - pkgs/netavark.bst
+  - pkgs/passt.bst
