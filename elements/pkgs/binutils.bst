@@ -5,7 +5,8 @@ kind: autotools
 
 build-depends:
   - bootstrap/stage1/gzip.bst
-  - bootstrap/stage1/bash.bst
+  - bootstrap/stage1/stage1.bst
+  - bootstrap/stage1/gcc.bst
 
 depends:
   - pkgs/glibc.bst
