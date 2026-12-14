@@ -5,4 +5,4 @@ projects:
     plugins/bst-plugins-community.bst:
     - ref: 0a08a520fb2b717877025f30d6088c3da2c204b813a5d2d786d09acf988ef29b
     bootstrap/stage1/fdo.bst:
-    - ref: 5ec57a69f70dbc1eb9dda79d04e7cc2a663dd000
+    - ref: 0dfe9dceb85ee31219210622498944a389d32589
