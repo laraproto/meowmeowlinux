@@ -22,7 +22,6 @@ build-depends:
   - pkgs/gzip.bst
   - pkgs/git.bst
   - pkgs/perl.bst
-  - pkgs/libunistring.bst # TODO: WORLD REBUILD This needs to be a runtime dep aswell
   - pkgs/bison.bst
   - pkgs/patch.bst
   - pkgs/findutils.bst
@@ -37,6 +36,7 @@ depends:
   - pkgs/libtasn.bst
   - pkgs/p11-kit.bst
   - pkgs/libidn2.bst
+  - pkgs/libunistring.bst
 
 variables:
   autogen: ./bootstrap --skip-po --no-git --gnulib-srcdir=gnulib && rm -r devel

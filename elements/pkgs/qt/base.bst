@@ -15,7 +15,7 @@ build-depends:
 depends:
   - pkgs/wayland.bst
   - pkgs/openssl3.bst
-  - pkgs/dbus-broker.bst # TODO: WORLD REBUILD - This should be pkgs/dbus.bst
+  - pkgs/dbus.bst
   - pkgs/mesa.bst
   - pkgs/wayland.bst
   - pkgs/alsa-lib.bst
