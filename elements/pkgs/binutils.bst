@@ -3,10 +3,12 @@ kind: autotools
 (@):
   - elements/bootstrap/use.yml
 
+build-depends:
+  - bootstrap/stage1/gzip.bst
+
 depends:
   - pkgs/glibc.bst
   - pkgs/zlib.bst
-  - bootstrap/stage1/gzip.bst
 
 sources:
   - kind: gnu
