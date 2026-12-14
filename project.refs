@@ -5874,7 +5874,7 @@ projects:
     pkgs/conmon.bst:
     - ref: c8cc2c4db27531bd4e084ce7857f73cd21ee639d
     pkgs/podman.bst:
-    - ref: 055de046937d29450f310fce0fe3071485d8bed9
+    - ref: 3471162efb28760529d852706c493c29245def6d
     pkgs/libassuan.bst:
     - ref: 0f84595a4bc706d3afb969d59618244c7db3b59f
     pkgs/gpgme.bst:
@@ -10089,3 +10089,5 @@ projects:
     - ref: a325260e0247dfc5cb2024748e5f99bbc3921089
     pkgs/xdg-utils.bst:
     - ref: 356c380ad6fecc9ce6bea1f6a77986ba67402c80
+    pkgs/fuse-overlayfs.bst:
+    - ref: 899cdaab386dc37b3dddc1c5d9cc3c093960e7cd

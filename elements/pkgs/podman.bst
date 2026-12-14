@@ -21,3 +21,4 @@ depends:
   - pkgs/libseccomp.bst
   - pkgs/netavark.bst
   - pkgs/passt.bst
+  - pkgs/fuse-overlayfs.bst
