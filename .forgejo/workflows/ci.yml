@@ -14,7 +14,7 @@ jobs:
           mkdir -pv ~/.config
           cat << EOF > ~/.config/buildstream.conf
           artifacts:
-            override-project-caches: true
+            override-project-caches: false
             servers:
               - url: https://meowcache.laratheprotogen.dev:11002
                 push: true
@@ -27,7 +27,7 @@ jobs:
                   access-token: ~/.config/buildstream.token
 
           source-caches:
-            override-project-caches: true
+            override-project-caches: false
             servers:
               - url: https://meowcache.laratheprotogen.dev:11002
                 push: true
