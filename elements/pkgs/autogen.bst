@@ -15,6 +15,4 @@ depends:
 
 variables:
   conf-local: --disable-dependency-tracking
-
-environment:
-  CFLAGS: "-Wno-error=discarded-qualifiers -Wno-error=unused-but-set-variable"
+  cflags-local: "-Wno-error=discarded-qualifiers -Wno-error=unused-but-set-variable"

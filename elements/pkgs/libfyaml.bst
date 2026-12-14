@@ -17,8 +17,6 @@ depends:
   - pkgs/libyaml.bst
   - pkgs/blake3.bst
 
-environment:
-  CFLAGS: "-D_POSIX_C_SOURCE=200112L"
-
 variables:
   conf-local: --disable-static
+  cflags-local: "-D_POSIX_C_SOURCE=200112L"

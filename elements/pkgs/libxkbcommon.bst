@@ -20,7 +20,6 @@ depends:
   - pkgs/wayland.bst
   - pkgs/wayland-protocols.bst
   - pkgs/xkeyboardconfig.bst
-  - pkgs/xwayland.bst
 
 variables:
   meson-local: -D enable-docs=false

@@ -12,10 +12,10 @@ build-depends:
   - groups/autotools.bst
   - pkgs/meson.bst
   - pkgs/pkgconf.bst
+  - pkgs/systemd-stage1.bst
 
 depends:
   - pkgs/libtasn.bst
-  - pkgs/systemd.bst
   - pkgs/libffi.bst
 
 variables:

@@ -23,8 +23,13 @@ build-depends:
   - pkgs/rsync.bst
   - pkgs/curl.bst
   - pkgs/qrencode.bst
+  - pkgs/libxkbcommon.bst
+  - pkgs/kmod.bst
+  - pkgs/libseccomp.bst
 
 depends:
+  - pkgs/gnutls.bst
+  - pkgs/libaudit.bst
   - pkgs/elfutils.bst
   - pkgs/acl.bst
   - pkgs/zstd.bst
@@ -39,8 +44,10 @@ depends:
   - pkgs/lz4.bst
   - pkgs/xz.bst
   - pkgs/pcre2.bst
-  - pkgs/kmod.bst
   - pkgs/libidn2.bst
+  - pkgs/libarchive.bst
+  - pkgs/libbpf.bst
+  - pkgs/p11-kit.bst
 
 runtime-depends:
   - pkgs/gcc-libs.bst
