@@ -7,7 +7,7 @@ jobs:
     container:
       volumes:
         - /cache:/root/.cache/buildstream
-    
+
     steps:
       - name: Setup Cache
         run: |
@@ -47,15 +47,11 @@ jobs:
           apt install pip bubblewrap lzip -y
 
           pip install buildstream --break-system-packages
-          pip install dulwich requests tomlkit --break-system-packages                            
+          pip install dulwich requests tomlkit --break-system-packages
 
       - name: Checkout
         uses: actions/checkout@v6
 
-      - name: Build Minimal
+      - name: Build All Targets
         run: |
-          bst build groups/minimum.bst
-
-      - name: Build Base Target
-        run: |
-          bst build targets/base.bst
+          bst build targets/all.bst
