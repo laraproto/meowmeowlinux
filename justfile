@@ -39,4 +39,4 @@ alus target branch stage=checkout: (checkout target stage)
     rm -rf build
     bst artifact checkout --directory build/devel targets/devel.bst --no-integrate
 
-    unshare --user --map-root-user alus --repo .alus --usr {{checkout}}/usr commit --branch {{branch}}
+    unshare --user --map-root-user alus --repo .alus --usr {{stage}}/usr commit --branch {{branch}}
