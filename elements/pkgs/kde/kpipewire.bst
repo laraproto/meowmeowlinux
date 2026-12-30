@@ -18,3 +18,4 @@ depends:
   - pkgs/kde/kcoreaddons.bst
   - pkgs/kde/plasma-wayland-protocols.bst
   - pkgs/pipewire.bst
+  - pkgs/libepoxy.bst
