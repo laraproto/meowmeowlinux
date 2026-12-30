@@ -63,7 +63,6 @@ build-depends:
   - pkgs/bison.bst
   - pkgs/flex.bst
   - pkgs/pkgconf.bst
-  - pkgs/libglvnd.bst
 
 depends:
   - pkgs/python/mako.bst
@@ -81,6 +80,7 @@ depends:
   - pkgs/glslang.bst
   - pkgs/libva.bst
   - pkgs/vulkan-loader.bst
+  - pkgs/libglvnd.bst
   - pkgs/spirv-llvm-translator.bst
   - pkgs/libxcb.bst
   - pkgs/libx11.bst
