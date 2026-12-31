@@ -26,7 +26,7 @@ checkout target stage=checkout: (build target)
 nspawn target stage=checkout: (checkout target stage)
     systemd-nspawn --boot --directory {{stage}} --network-veth -x
 
-build-live target stage=checkout: (checkout target stage) (alus target "live")
+build-live target stage=checkout: (checkout target stage) (alus target "live" stage)
     mkdir -pv live
     rm -f live/{{target}}*
     unshare --user --map-root-user systemd-repart --definitions=files/iso-repart.d live/{{target}}.iso --el-torito=yes --empty=create --size=auto --split=true --offline=true --copy-source={{stage}}
