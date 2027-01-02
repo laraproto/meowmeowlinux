@@ -17,5 +17,7 @@ workspaces
 venv
 
 /live
-/.alus
 /build
+
+/repo
+/alus-cache

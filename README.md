@@ -15,3 +15,5 @@ Buildstream is required here, in addition buildstream has to have requests, dulw
 pipx install buildstream
 pipx inject buildstream requests dulwich tomlkit
 ```
+
+For packaging, you will require the latest versions of [alus](https://github.com/Taxrosdev/ALUS) and [alus-bst](https://git.laratheprotogen.dev/meowmeowlinux/alus-bst). Be aware, that the development pace of these tools are quite fast, and you will likely need to update them frequently.
