@@ -1,6 +1,0 @@
-Name = "Devel"
-Description = "Compiler toolchain"
-
-[[External]]
-InsertedPath = ""
-SourcePath = "build/devel"

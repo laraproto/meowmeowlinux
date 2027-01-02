@@ -34,6 +34,7 @@ vm target stage=checkout: (build-live target stage)
     qemu-system-x86_64 -smp $(nproc) -m 2G -drive file=live/{{target}}.iso -bios /usr/share/ovmf/x64/OVMF.4m.fd -M q35 -serial mon:stdio -cpu Nehalem
 
 alus target: (build target)
-    alus repo --repo-path=repo init
+    # Initialize repository if non-existant
+    if [ ! -d "repo" ]; then alus repo --repo-path=repo init; fi
     # Unshare so that we package things as root
     unshare --user --map-root-user alus-bst --strip-prefixes=pkgs- --strip-prefixes=groups- --strip-prefixes=kde- repo targets/{{target}}.bst
